@@ -1,5 +1,7 @@
 # ForgeAI: the agent that builds agents
 
+**Live app: https://forgeai-vani.streamlit.app/** (click *Try it now*, no sign-up needed)
+
 ForgeAI takes **a one-paragraph brief and a folder of documents** and, unattended, produces a
 **working, tested agent**: system prompt, retrieval configuration, tool selection, output contract and an
 auto-generated eval set. It then improves that agent in a critic–optimizer loop (max 3 iterations) and
