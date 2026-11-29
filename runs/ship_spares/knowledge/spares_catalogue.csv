@@ -1,0 +1,31 @@
+part_no,description,equipment,maker,unit_price_usd,stock_qty,warehouse,lead_time_days,supplier_id,criticality
+MMS-ME6S5-001,Fuel injection valve,Main Engine ME-6S50,Nordic Diesel Works,1757.50,8,Rotterdam,28,SUP-01,high
+MMS-ME6S5-002,Exhaust valve spindle,Main Engine ME-6S50,Nordic Diesel Works,6400.00,6,Fujairah,10,SUP-03,high
+MMS-ME6S5-003,Piston ring set,Main Engine ME-6S50,Nordic Diesel Works,2802.50,3,Fujairah,10,SUP-03,high
+MMS-ME6S5-004,Cylinder liner O-ring kit,Main Engine ME-6S50,Nordic Diesel Works,199.50,5,Fujairah,21,SUP-03,medium
+MMS-ME6S5-005,Starting air valve,Main Engine ME-6S50,Nordic Diesel Works,3255.00,1,Fujairah,10,SUP-03,medium
+MMS-ME6S5-006,Fuel pump plunger and barrel,Main Engine ME-6S50,Nordic Diesel Works,4987.50,12,Singapore,7,SUP-02,high
+MMS-AGL23-007,Turbocharger cartridge,Auxiliary Generator AG-L23,Hanseatic Power,9310.00,1,Singapore,14,SUP-02,high
+MMS-AGL23-008,Fuel injector nozzle,Auxiliary Generator AG-L23,Hanseatic Power,357.00,12,Rotterdam,21,SUP-01,medium
+MMS-AGL23-009,Lube oil filter element,Auxiliary Generator AG-L23,Hanseatic Power,45.00,20,Singapore,14,SUP-02,low
+MMS-AGL23-010,Cylinder head gasket,Auxiliary Generator AG-L23,Hanseatic Power,114.00,8,Fujairah,28,SUP-01,medium
+MMS-AGL23-011,Governor actuator,Auxiliary Generator AG-L23,Hanseatic Power,4940.00,2,Singapore,14,SUP-02,high
+MMS-FP500-012,Bowl disc stack,Fuel Oil Purifier FP-500,Separon,2730.00,8,Fujairah,21,SUP-03,medium
+MMS-FP500-013,Purifier gravity disc set,Fuel Oil Purifier FP-500,Separon,189.00,20,Fujairah,10,SUP-03,low
+MMS-FP500-014,Main seal ring kit,Fuel Oil Purifier FP-500,Separon,247.00,1,Singapore,14,SUP-02,medium
+MMS-FP500-015,Operating water solenoid valve,Fuel Oil Purifier FP-500,Separon,655.50,6,Singapore,14,SUP-02,medium
+MMS-BP300-016,Mechanical seal,Ballast Pump BP-300,Aquaflow Pumps,1450.00,0,Fujairah,21,SUP-03,high
+MMS-BP300-017,Impeller,Ballast Pump BP-300,Aquaflow Pumps,1995.00,8,Singapore,10,SUP-02,medium
+MMS-BP300-018,Wear ring,Ballast Pump BP-300,Aquaflow Pumps,325.50,4,Fujairah,21,SUP-03,low
+MMS-BP300-019,Pump shaft bearing,Ballast Pump BP-300,Aquaflow Pumps,240.00,5,Rotterdam,14,SUP-01,medium
+MMS-AC2-020,Valve plate assembly,Air Compressor AC-2,Kompressor AG,780.00,8,Rotterdam,14,SUP-01,medium
+MMS-AC2-021,Piston ring kit,Air Compressor AC-2,Kompressor AG,157.50,30,Rotterdam,21,SUP-01,low
+MMS-AC2-022,Unloader valve,Air Compressor AC-2,Kompressor AG,420.00,12,Rotterdam,28,SUP-01,medium
+MMS-AC2-023,Safety relief valve,Air Compressor AC-2,Kompressor AG,588.00,12,Fujairah,35,SUP-03,high
+MMS-SGH4-024,Hydraulic pump seal kit,Steering Gear SG-H4,Helmtek,931.00,1,Rotterdam,14,SUP-01,high
+MMS-SGH4-025,Rudder actuator O-ring set,Steering Gear SG-H4,Helmtek,313.50,2,Fujairah,7,SUP-02,medium
+MMS-SGH4-026,Hydraulic filter element,Steering Gear SG-H4,Helmtek,95.00,15,Rotterdam,28,SUP-01,low
+MMS-OB1-027,Burner nozzle,Oil-Fired Boiler OB-1,Thermarine,389.50,3,Fujairah,10,SUP-03,medium
+MMS-OB1-028,Flame scanner,Oil-Fired Boiler OB-1,Thermarine,1250.00,1,Singapore,14,SUP-02,high
+MMS-OB1-029,Ignition electrode,Oil-Fired Boiler OB-1,Thermarine,85.00,20,Singapore,7,SUP-02,low
+MMS-OB1-030,Water level gauge glass,Oil-Fired Boiler OB-1,Thermarine,140.00,2,Fujairah,10,SUP-03,medium

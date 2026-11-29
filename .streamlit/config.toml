@@ -1,0 +1,22 @@
+[theme]
+base = "dark"
+primaryColor = "#e8e8e8"
+backgroundColor = "#0a0a0a"
+secondaryBackgroundColor = "#161616"
+textColor = "#ececec"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter"
+codeFont = "monospace"
+baseFontSize = 15
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+
+[server]
+maxUploadSize = 10
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+showErrorDetails = false

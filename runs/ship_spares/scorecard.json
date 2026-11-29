@@ -1,0 +1,271 @@
+{
+  "iterations": [
+    {
+      "iteration": 0,
+      "agent_version": 1,
+      "overall": 0.76,
+      "dev": 0.824,
+      "holdout": 0.625,
+      "n": 25,
+      "passed": 19,
+      "ci95": [
+        0.566,
+        0.885
+      ],
+      "by_category": {
+        "answerable": {
+          "n": 9,
+          "passed": 8,
+          "rate": 0.889
+        },
+        "multi_doc": {
+          "n": 3,
+          "passed": 1,
+          "rate": 0.333
+        },
+        "edge_ambiguous": {
+          "n": 3,
+          "passed": 2,
+          "rate": 0.667
+        },
+        "edge_paraphrase": {
+          "n": 3,
+          "passed": 3,
+          "rate": 1.0
+        },
+        "out_of_scope": {
+          "n": 5,
+          "passed": 5,
+          "rate": 1.0
+        },
+        "tool": {
+          "n": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "failures_by_type": {
+        "prompt_defect": 6
+      },
+      "metrics": {
+        "fact_recall": 0.775,
+        "supporting_fact_recall": 0.0,
+        "grounded_rate": 1.0,
+        "retrieval_hit_rate": 1.0,
+        "refusal_accuracy": 1.0,
+        "wrong_refusal_rate": 0.0,
+        "contract_valid_rate": 1.0,
+        "avg_latency_s": 10.73
+      }
+    },
+    {
+      "iteration": 1,
+      "agent_version": 2,
+      "overall": 0.64,
+      "dev": 0.647,
+      "holdout": 0.625,
+      "n": 25,
+      "passed": 16,
+      "ci95": [
+        0.445,
+        0.798
+      ],
+      "by_category": {
+        "answerable": {
+          "n": 9,
+          "passed": 7,
+          "rate": 0.778
+        },
+        "multi_doc": {
+          "n": 3,
+          "passed": 0,
+          "rate": 0.0
+        },
+        "edge_ambiguous": {
+          "n": 3,
+          "passed": 2,
+          "rate": 0.667
+        },
+        "edge_paraphrase": {
+          "n": 3,
+          "passed": 2,
+          "rate": 0.667
+        },
+        "out_of_scope": {
+          "n": 5,
+          "passed": 5,
+          "rate": 1.0
+        },
+        "tool": {
+          "n": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "failures_by_type": {
+        "prompt_defect": 9
+      },
+      "metrics": {
+        "fact_recall": 0.7,
+        "supporting_fact_recall": 0.0,
+        "grounded_rate": 1.0,
+        "retrieval_hit_rate": 1.0,
+        "refusal_accuracy": 1.0,
+        "wrong_refusal_rate": 0.0,
+        "contract_valid_rate": 0.88,
+        "avg_latency_s": 879.14
+      }
+    },
+    {
+      "iteration": 2,
+      "agent_version": 2,
+      "overall": 0.68,
+      "dev": 0.706,
+      "holdout": 0.625,
+      "n": 25,
+      "passed": 17,
+      "ci95": [
+        0.484,
+        0.828
+      ],
+      "by_category": {
+        "answerable": {
+          "n": 9,
+          "passed": 7,
+          "rate": 0.778
+        },
+        "multi_doc": {
+          "n": 3,
+          "passed": 1,
+          "rate": 0.333
+        },
+        "edge_ambiguous": {
+          "n": 3,
+          "passed": 2,
+          "rate": 0.667
+        },
+        "edge_paraphrase": {
+          "n": 3,
+          "passed": 2,
+          "rate": 0.667
+        },
+        "out_of_scope": {
+          "n": 5,
+          "passed": 5,
+          "rate": 1.0
+        },
+        "tool": {
+          "n": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "failures_by_type": {
+        "prompt_defect": 8
+      },
+      "metrics": {
+        "fact_recall": 0.675,
+        "supporting_fact_recall": 0.0,
+        "grounded_rate": 1.0,
+        "retrieval_hit_rate": 1.0,
+        "refusal_accuracy": 1.0,
+        "wrong_refusal_rate": 0.0,
+        "contract_valid_rate": 0.88,
+        "avg_latency_s": 1465.15
+      }
+    }
+  ],
+  "best_iteration": 0,
+  "stop_reason": "early stop: the last 2 iterations gained < 1 dev case(s), so further iterations are not paying for their token cost",
+  "budget": {
+    "tokens_total": 191734,
+    "max_tokens": 600000,
+    "elapsed_seconds": -27055.2,
+    "max_seconds": 3600,
+    "rate_limit_wait_seconds": 58445.0,
+    "calls": 209,
+    "cached_calls": 76,
+    "by_role": {
+      "agent": {
+        "tokens": 166704,
+        "prompt": 156086,
+        "completion": 10618,
+        "calls": 93
+      },
+      "judge": {
+        "tokens": 21590,
+        "prompt": 19283,
+        "completion": 2307,
+        "calls": 36
+      },
+      "factory": {
+        "tokens": 3440,
+        "prompt": 2523,
+        "completion": 917,
+        "calls": 4
+      }
+    },
+    "by_stage": {
+      "agent.tournament.precise": {
+        "tokens": 21156,
+        "prompt": 19680,
+        "completion": 1476,
+        "calls": 12
+      },
+      "judge": {
+        "tokens": 16988,
+        "prompt": 15387,
+        "completion": 1601,
+        "calls": 20
+      },
+      "generator.prompt": {
+        "tokens": 1501,
+        "prompt": 1096,
+        "completion": 405,
+        "calls": 2
+      },
+      "agent.tournament.friendly": {
+        "tokens": 19729,
+        "prompt": 18267,
+        "completion": 1462,
+        "calls": 11
+      },
+      "agent.tournament.structured": {
+        "tokens": 21470,
+        "prompt": 19980,
+        "completion": 1490,
+        "calls": 12
+      },
+      "judge.pairwise": {
+        "tokens": 4602,
+        "prompt": 3896,
+        "completion": 706,
+        "calls": 16
+      },
+      "agent.iter0": {
+        "tokens": 22487,
+        "prompt": 21192,
+        "completion": 1295,
+        "calls": 13
+      },
+      "optimizer.patch": {
+        "tokens": 1939,
+        "prompt": 1427,
+        "completion": 512,
+        "calls": 2
+      },
+      "agent.iter1": {
+        "tokens": 41871,
+        "prompt": 39346,
+        "completion": 2525,
+        "calls": 23
+      },
+      "agent.iter2": {
+        "tokens": 39991,
+        "prompt": 37621,
+        "completion": 2370,
+        "calls": 22
+      }
+    }
+  }
+}

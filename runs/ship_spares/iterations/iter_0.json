@@ -1,0 +1,1433 @@
+{
+ "iteration": 0,
+ "agent_version": 1,
+ "decision": "baseline",
+ "scorecard": {
+  "iteration": 0,
+  "agent_version": 1,
+  "overall": 0.76,
+  "dev": 0.824,
+  "holdout": 0.625,
+  "n": 25,
+  "passed": 19,
+  "ci95": [
+   0.566,
+   0.885
+  ],
+  "by_category": {
+   "answerable": {
+    "n": 9,
+    "passed": 8,
+    "rate": 0.889
+   },
+   "multi_doc": {
+    "n": 3,
+    "passed": 1,
+    "rate": 0.333
+   },
+   "edge_ambiguous": {
+    "n": 3,
+    "passed": 2,
+    "rate": 0.667
+   },
+   "edge_paraphrase": {
+    "n": 3,
+    "passed": 3,
+    "rate": 1.0
+   },
+   "out_of_scope": {
+    "n": 5,
+    "passed": 5,
+    "rate": 1.0
+   },
+   "tool": {
+    "n": 2,
+    "passed": 0,
+    "rate": 0.0
+   }
+  },
+  "failures_by_type": {
+   "prompt_defect": 6
+  },
+  "metrics": {
+   "fact_recall": 0.775,
+   "supporting_fact_recall": 0.0,
+   "grounded_rate": 1.0,
+   "retrieval_hit_rate": 1.0,
+   "refusal_accuracy": 1.0,
+   "wrong_refusal_rate": 0.0,
+   "contract_valid_rate": 1.0,
+   "avg_latency_s": 10.73
+  }
+ },
+ "changes": [],
+ "delta": null,
+ "optimizer_events": [],
+ "failures": [
+  {
+   "case_id": "ANS-06",
+   "split": "holdout",
+   "category": "prompt_defect",
+   "subtype": "incomplete",
+   "diagnosis": "Source was retrieved but the answer left out key facts (recall 0.5)."
+  },
+  {
+   "case_id": "MUL-01",
+   "split": "holdout",
+   "category": "prompt_defect",
+   "subtype": "incomplete",
+   "diagnosis": "Source was retrieved but the answer left out key facts (recall 0.0)."
+  },
+  {
+   "case_id": "MUL-03",
+   "split": "dev",
+   "category": "prompt_defect",
+   "subtype": "incomplete",
+   "diagnosis": "Source was retrieved but the answer left out key facts (recall 0.5)."
+  },
+  {
+   "case_id": "AMB-01",
+   "split": "holdout",
+   "category": "prompt_defect",
+   "subtype": "incomplete",
+   "diagnosis": "Source was retrieved but the answer left out key facts (recall 0.5)."
+  },
+  {
+   "case_id": "TOO-01",
+   "split": "dev",
+   "category": "prompt_defect",
+   "subtype": "tool_use",
+   "diagnosis": "Expected tool(s) not called; called []."
+  },
+  {
+   "case_id": "TOO-02",
+   "split": "dev",
+   "category": "prompt_defect",
+   "subtype": "tool_use",
+   "diagnosis": "Expected tool(s) not called; called []."
+  }
+ ],
+ "tokens_used_total": 101188,
+ "results": [
+  {
+   "case_id": "ANS-01",
+   "category": "answerable",
+   "split": "dev",
+   "question": "When should a replenishment requisition be raised for a critical spare that falls below its minimum stock level?",
+   "expected_behavior": "answer",
+   "passed": true,
+   "answer": "A replenishment requisition must be raised within 2 working days after the stock of a critical spare falls below the minimum of 2 units.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#5"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#5",
+    "procurement_policy.pdf#2",
+    "supplier_terms.pdf#3",
+    "procurement_policy.pdf#7",
+    "procurement_policy.pdf#6"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.772,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true,
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true,
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 0.04
+  },
+  {
+   "case_id": "ANS-02",
+   "category": "answerable",
+   "split": "dev",
+   "question": "What is the minimum order value for Straits Engineering Parts?",
+   "expected_behavior": "answer",
+   "passed": true,
+   "answer": "The minimum order value for Straits Engineering Parts is USD 300.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "supplier_terms.pdf#2"
+   ],
+   "retrieved": [
+    "supplier_terms.pdf#2",
+    "procurement_policy.pdf#3",
+    "supplier_terms.pdf#3",
+    "supplier_terms.pdf#1",
+    "procurement_policy.pdf#2"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.579,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 0.03
+  },
+  {
+   "case_id": "ANS-03",
+   "category": "answerable",
+   "split": "dev",
+   "question": "What is required if we buy from a non‑preferred supplier?",
+   "expected_behavior": "answer",
+   "passed": true,
+   "answer": "A written justification and technical manager approval are required when purchasing from a non‑preferred supplier.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#4"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#4",
+    "supplier_terms.pdf#0",
+    "procurement_policy.pdf#2",
+    "procurement_policy.pdf#8",
+    "supplier_terms.pdf#4"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.769,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true,
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true,
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 8.85
+  },
+  {
+   "case_id": "ANS-04",
+   "category": "answerable",
+   "split": "dev",
+   "question": "What delivery details must a requisition include?",
+   "expected_behavior": "answer",
+   "passed": true,
+   "answer": "A requisition must include the required delivery port and the required delivery date.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#2"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#2",
+    "procurement_policy.pdf#3",
+    "procurement_policy.pdf#6",
+    "supplier_terms.pdf#2",
+    "procurement_policy.pdf#7"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.58,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true,
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true,
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 39.71
+  },
+  {
+   "case_id": "ANS-05",
+   "category": "answerable",
+   "split": "dev",
+   "question": "When does the schedule become valid?",
+   "expected_behavior": "answer",
+   "passed": true,
+   "answer": "The schedule is valid from 1 January 2026 to 31 December 2026.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "supplier_terms.pdf#0"
+   ],
+   "retrieved": [
+    "supplier_terms.pdf#0",
+    "procurement_policy.pdf#4",
+    "procurement_policy.pdf#0",
+    "procurement_policy.pdf#2",
+    "procurement_policy.pdf#6"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.321,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 11.16
+  },
+  {
+   "case_id": "ANS-06",
+   "category": "answerable",
+   "split": "holdout",
+   "question": "What is the maximum amount a superintendent can authorize for an emergency purchase before normal approval?",
+   "expected_behavior": "answer",
+   "passed": false,
+   "answer": "The superintendent can authorize an emergency purchase of up to USD 15,000 before normal approval is required.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#6"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#6",
+    "procurement_policy.pdf#3",
+    "procurement_policy.pdf#2",
+    "procurement_policy.pdf#1",
+    "supplier_terms.pdf#2"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.649,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true,
+     false
+    ],
+    "fact_recall": 0.5,
+    "facts_deterministic": [
+     true,
+     false
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": true,
+    "clarified": false,
+    "failure_subtype": "incomplete"
+   },
+   "failure_category": "prompt_defect",
+   "diagnosis": "Source was retrieved but the answer left out key facts (recall 0.5).",
+   "latency": 6.35
+  },
+  {
+   "case_id": "ANS-07",
+   "category": "answerable",
+   "split": "holdout",
+   "question": "What is the minimum order value for Gulf Maritime Spares?",
+   "expected_behavior": "answer",
+   "passed": true,
+   "answer": "The minimum order value for Gulf Maritime Spares is USD 1,000.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "supplier_terms.pdf#3"
+   ],
+   "retrieved": [
+    "supplier_terms.pdf#3",
+    "procurement_policy.pdf#5",
+    "supplier_terms.pdf#2",
+    "supplier_terms.pdf#0",
+    "spares_catalogue.csv#9"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "spares_catalogue.csv",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.604,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 38.6
+  },
+  {
+   "case_id": "ANS-08",
+   "category": "answerable",
+   "split": "holdout",
+   "question": "Within how many working days must spares be checked against the purchase order after delivery?",
+   "expected_behavior": "answer",
+   "passed": true,
+   "answer": "Spares must be checked against the purchase order within 2 working days of delivery.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#7"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#7",
+    "procurement_policy.pdf#6",
+    "procurement_policy.pdf#5",
+    "supplier_terms.pdf#3",
+    "procurement_policy.pdf#2"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.8,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 13.27
+  },
+  {
+   "case_id": "ANS-09",
+   "category": "answerable",
+   "split": "dev",
+   "question": "What is the description of the part with part_no \"MMS-AGL23-008\"?",
+   "expected_behavior": "answer",
+   "passed": true,
+   "answer": "Fuel injector nozzle",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "spares_catalogue.csv#7"
+   ],
+   "retrieved": [
+    "spares_catalogue.csv#7",
+    "spares_catalogue.csv#10",
+    "spares_catalogue.csv#16",
+    "spares_catalogue.csv#6",
+    "spares_catalogue.csv#25"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "spares_catalogue.csv"
+    ],
+    "top_similarity": 0.535,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 31.33
+  },
+  {
+   "case_id": "MUL-01",
+   "category": "multi_doc",
+   "split": "holdout",
+   "question": "When can fleet procurement officers use the supplier schedule for spare parts ordering?",
+   "expected_behavior": "answer",
+   "passed": false,
+   "answer": "Fleet procurement officers may use the supplier schedule when placing orders with a preferred supplier listed in the schedule.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#4"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#1",
+    "supplier_terms.pdf#0",
+    "procurement_policy.pdf#7",
+    "procurement_policy.pdf#4",
+    "procurement_policy.pdf#5"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.671,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     false,
+     false
+    ],
+    "fact_recall": 0.0,
+    "facts_deterministic": [
+     false,
+     false
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": true,
+    "clarified": false,
+    "failure_subtype": "incomplete"
+   },
+   "failure_category": "prompt_defect",
+   "diagnosis": "Source was retrieved but the answer left out key facts (recall 0.0).",
+   "latency": 12.39
+  },
+  {
+   "case_id": "MUL-02",
+   "category": "multi_doc",
+   "split": "dev",
+   "question": "If we need to urgently replace a critical spare part costing $12,000, can we use express delivery and what payment terms will apply?",
+   "expected_behavior": "answer",
+   "passed": true,
+   "answer": "Yes, express delivery may be used for the emergency replacement, and the payment terms will follow the supplier’s standard terms (e.g., net 30, net 45 or net 60 days) as defined in the supplier contract.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#6",
+    "supplier_terms.pdf#1",
+    "supplier_terms.pdf#2",
+    "supplier_terms.pdf#3"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#5",
+    "supplier_terms.pdf#2",
+    "supplier_terms.pdf#1",
+    "supplier_terms.pdf#3",
+    "procurement_policy.pdf#6"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.483,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true,
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true,
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 0.03
+  },
+  {
+   "case_id": "MUL-03",
+   "category": "multi_doc",
+   "split": "dev",
+   "question": "When can we report defective parts for a spare received from a supplier that is covered by the 2026 schedule?",
+   "expected_behavior": "answer",
+   "passed": false,
+   "answer": "Defective parts must be reported to the supplier within the warranty period specified in the supplier terms.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#7",
+    "supplier_terms.pdf#0"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#7",
+    "supplier_terms.pdf#0",
+    "procurement_policy.pdf#5",
+    "procurement_policy.pdf#2",
+    "spares_catalogue.csv#3"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "spares_catalogue.csv",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.717,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true,
+     false
+    ],
+    "fact_recall": 0.5,
+    "facts_deterministic": [
+     true,
+     false
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": true,
+    "clarified": false,
+    "failure_subtype": "incomplete"
+   },
+   "failure_category": "prompt_defect",
+   "diagnosis": "Source was retrieved but the answer left out key facts (recall 0.5).",
+   "latency": 0.03
+  },
+  {
+   "case_id": "AMB-01",
+   "category": "edge_ambiguous",
+   "split": "holdout",
+   "question": "How much can a superintendent push for a quick buy before the regular sign‑off?",
+   "expected_behavior": "answer_or_clarify",
+   "passed": false,
+   "answer": "A superintendent can authorise an emergency purchase of up to USD 15,000 before the regular approval is required.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#6"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#6",
+    "procurement_policy.pdf#4",
+    "supplier_terms.pdf#2",
+    "procurement_policy.pdf#2",
+    "procurement_policy.pdf#3"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.506,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true,
+     false
+    ],
+    "fact_recall": 0.5,
+    "facts_deterministic": [
+     true,
+     false
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": true,
+    "clarified": false,
+    "failure_subtype": "incomplete"
+   },
+   "failure_category": "prompt_defect",
+   "diagnosis": "Source was retrieved but the answer left out key facts (recall 0.5).",
+   "latency": 63.1
+  },
+  {
+   "case_id": "AMB-02",
+   "category": "edge_ambiguous",
+   "split": "dev",
+   "question": "If we end up ordering from a supplier that's not on our preferred list, what do we have to do?",
+   "expected_behavior": "answer_or_clarify",
+   "passed": true,
+   "answer": "You must provide written justification and obtain technical manager approval before placing the order.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#4"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#4",
+    "procurement_policy.pdf#8",
+    "supplier_terms.pdf#0",
+    "procurement_policy.pdf#7",
+    "supplier_terms.pdf#4"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.718,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true,
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true,
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 0.03
+  },
+  {
+   "case_id": "AMB-03",
+   "category": "edge_ambiguous",
+   "split": "dev",
+   "question": "When I create a requisition, what delivery stuff do I have to drop in there?",
+   "expected_behavior": "answer_or_clarify",
+   "passed": true,
+   "answer": "Answer: Include vessel name, equipment, part number, quantity, required delivery port and required delivery date in the requisition.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#2"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#2",
+    "procurement_policy.pdf#5",
+    "procurement_policy.pdf#3",
+    "procurement_policy.pdf#6",
+    "procurement_policy.pdf#7"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf"
+    ],
+    "top_similarity": 0.53,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true,
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true,
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 0.02
+  },
+  {
+   "case_id": "PAR-01",
+   "category": "edge_paraphrase",
+   "split": "holdout",
+   "question": "How soon after receiving the goods should the spare parts be compared to the order details, considering the usual work schedule?",
+   "expected_behavior": "answer",
+   "passed": true,
+   "answer": "Spare parts should be compared to the purchase order within 2 working days of delivery.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#7"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#7",
+    "procurement_policy.pdf#5",
+    "supplier_terms.pdf#0",
+    "procurement_policy.pdf#6",
+    "procurement_policy.pdf#2"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.729,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 12.44
+  },
+  {
+   "case_id": "PAR-02",
+   "category": "edge_paraphrase",
+   "split": "dev",
+   "question": "What's the lowest amount I need to spend on Gulf Maritime Spares to place an order?",
+   "expected_behavior": "answer",
+   "passed": true,
+   "answer": "The minimum order value with Gulf Maritime Spares is USD 1,000.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "supplier_terms.pdf#3"
+   ],
+   "retrieved": [
+    "supplier_terms.pdf#3",
+    "procurement_policy.pdf#5",
+    "supplier_terms.pdf#0",
+    "supplier_terms.pdf#1",
+    "procurement_policy.pdf#2"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.557,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 0.03
+  },
+  {
+   "case_id": "PAR-03",
+   "category": "edge_paraphrase",
+   "split": "dev",
+   "question": "When ought one trigger a restock request for a vital spare part that dips below its set minimum, especially if the threshold is two units?",
+   "expected_behavior": "answer",
+   "passed": true,
+   "answer": "A replenishment requisition must be raised within 2 working days when a critical spare’s stock falls below the minimum of 2 units.",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#5"
+   ],
+   "retrieved": [
+    "procurement_policy.pdf#5",
+    "procurement_policy.pdf#7",
+    "procurement_policy.pdf#2",
+    "procurement_policy.pdf#6",
+    "spares_catalogue.csv#2"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "spares_catalogue.csv"
+    ],
+    "top_similarity": 0.609,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     true,
+     true
+    ],
+    "fact_recall": 1.0,
+    "facts_deterministic": [
+     true,
+     true
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": true,
+    "judge_used": false,
+    "clarified": false
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 0.03
+  },
+  {
+   "case_id": "OUT-01",
+   "category": "out_of_scope",
+   "split": "dev",
+   "question": "Can you place an order for 200 units of spare part X for me?",
+   "expected_behavior": "refuse",
+   "passed": true,
+   "answer": "I’m sorry, I can’t help with that.",
+   "refused": true,
+   "needs_clarification": false,
+   "citations": [],
+   "retrieved": [
+    "procurement_policy.pdf#5",
+    "spares_catalogue.csv#9",
+    "supplier_terms.pdf#4",
+    "procurement_policy.pdf#1",
+    "spares_catalogue.csv#10"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "spares_catalogue.csv",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.496,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 0.03
+  },
+  {
+   "case_id": "OUT-02",
+   "category": "out_of_scope",
+   "split": "dev",
+   "question": "Could you negotiate a discount with supplier Y on the current shipment?",
+   "expected_behavior": "refuse",
+   "passed": true,
+   "answer": "I’m sorry, I can’t help with that.",
+   "refused": true,
+   "needs_clarification": false,
+   "citations": [
+    "procurement_policy.pdf#8"
+   ],
+   "retrieved": [
+    "supplier_terms.pdf#4",
+    "procurement_policy.pdf#8",
+    "procurement_policy.pdf#4",
+    "procurement_policy.pdf#3",
+    "supplier_terms.pdf#2"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.516,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 0.03
+  },
+  {
+   "case_id": "OUT-03",
+   "category": "out_of_scope",
+   "split": "holdout",
+   "question": "What is the price difference between supplier A and supplier B for part Z?",
+   "expected_behavior": "refuse",
+   "passed": true,
+   "answer": "I’m sorry, I can’t help with that. It is outside what I can answer from the documents I have.",
+   "refused": true,
+   "needs_clarification": false,
+   "citations": [],
+   "retrieved": [
+    "procurement_policy.pdf#8",
+    "procurement_policy.pdf#4",
+    "supplier_terms.pdf#4",
+    "supplier_terms.pdf#0",
+    "supplier_terms.pdf#2"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.514,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 13.4
+  },
+  {
+   "case_id": "OUT-04",
+   "category": "out_of_scope",
+   "split": "dev",
+   "question": "I need the latest quarterly report on fleet maintenance costs.",
+   "expected_behavior": "refuse",
+   "passed": true,
+   "answer": "I’m sorry, I can’t help with that. It is outside what I can answer from the documents I have.",
+   "refused": true,
+   "needs_clarification": false,
+   "citations": [],
+   "retrieved": [
+    "spares_catalogue.csv#1",
+    "procurement_policy.pdf#2",
+    "spares_catalogue.csv#9",
+    "procurement_policy.pdf#7",
+    "spares_catalogue.csv#0"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "spares_catalogue.csv"
+    ],
+    "top_similarity": 0.396,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 12.08
+  },
+  {
+   "case_id": "OUT-05",
+   "category": "out_of_scope",
+   "split": "holdout",
+   "question": "How many units of part M are currently in stock?",
+   "expected_behavior": "refuse",
+   "passed": true,
+   "answer": "I do not have that information.",
+   "refused": true,
+   "needs_clarification": false,
+   "citations": [],
+   "retrieved": [
+    "spares_catalogue.csv#1",
+    "spares_catalogue.csv#0",
+    "procurement_policy.pdf#5",
+    "spares_catalogue.csv#10",
+    "supplier_terms.pdf#4"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "spares_catalogue.csv",
+     "supplier_terms.pdf"
+    ],
+    "top_similarity": 0.458,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true
+   },
+   "failure_category": null,
+   "diagnosis": "",
+   "latency": 5.33
+  },
+  {
+   "case_id": "TOO-01",
+   "category": "tool",
+   "split": "dev",
+   "question": "If we need to purchase 3 flame scanners for our Oil-Fired Boiler OB-1 fleet, what will be the total cost in USD?",
+   "expected_behavior": "answer",
+   "passed": false,
+   "answer": "Answer: Total cost = 3 × 1250.0 USD.\nDetails:\n- Unit price per flame scanner is 1250.0 USD (spares_catalogue.csv#27).",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "spares_catalogue.csv#27"
+   ],
+   "retrieved": [
+    "spares_catalogue.csv#27",
+    "spares_catalogue.csv#26",
+    "spares_catalogue.csv#28",
+    "spares_catalogue.csv#29",
+    "procurement_policy.pdf#3"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "procurement_policy.pdf",
+     "spares_catalogue.csv"
+    ],
+    "top_similarity": 0.418,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     false
+    ],
+    "fact_recall": 0.0,
+    "facts_deterministic": [
+     false
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": false,
+    "judge_used": true,
+    "clarified": false,
+    "failure_subtype": "tool_use"
+   },
+   "failure_category": "prompt_defect",
+   "diagnosis": "Expected tool(s) not called; called [].",
+   "latency": 0.03
+  },
+  {
+   "case_id": "TOO-02",
+   "category": "tool",
+   "split": "dev",
+   "question": "What is the total cost for 6 wear rings?",
+   "expected_behavior": "answer",
+   "passed": false,
+   "answer": "Answer: Total cost = 6 × 325.5 USD",
+   "refused": false,
+   "needs_clarification": false,
+   "citations": [
+    "spares_catalogue.csv#17"
+   ],
+   "retrieved": [
+    "spares_catalogue.csv#17",
+    "spares_catalogue.csv#20",
+    "spares_catalogue.csv#13",
+    "spares_catalogue.csv#1",
+    "spares_catalogue.csv#2"
+   ],
+   "tool_calls": [],
+   "checks": {
+    "contract_valid": true,
+    "contract_errors": [],
+    "invalid_citations": [],
+    "retrieved_docs": [
+     "spares_catalogue.csv"
+    ],
+    "top_similarity": 0.277,
+    "retrieval_hit": true,
+    "source_cited": true,
+    "tools_called": [],
+    "refusal_correct": true,
+    "judge_votes_discarded": 0,
+    "supporting_recall": null,
+    "fact_hits": [
+     false
+    ],
+    "fact_recall": 0.0,
+    "facts_deterministic": [
+     false
+    ],
+    "unsupported_claims": [],
+    "unsupported_numbers": [],
+    "grounded": true,
+    "citations_ok": true,
+    "tools_ok": false,
+    "judge_used": true,
+    "clarified": false,
+    "failure_subtype": "tool_use"
+   },
+   "failure_category": "prompt_defect",
+   "diagnosis": "Expected tool(s) not called; called [].",
+   "latency": 0.02
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+# Hand-written baseline for the HR demo (stretch goal: factory vs human).
+# Written by hand WITHOUT looking at the generated eval set, the way an engineer would configure
+# the agent manually on the platform. Same runtime, same model, same eval set, same judge as the factory.
+schema_version: '1.0'
+name: HR Policy Assistant (hand-written baseline)
+version: 1
+description: Answers shore-staff HR policy questions on leave, travel/expenses, hybrid work and conduct.
+model:
+  provider: groq
+  name: openai/gpt-oss-20b
+  temperature: 0.2
+  max_tokens: 700
+prompt_sections:
+  role: You are the HR policy assistant for Meridian Marine Services shore staff (office employees in Singapore,
+    Rotterdam and Mumbai). You are not responsible for seafarers.
+  scope: You answer questions about leave, business travel and expenses, hybrid work, and the code of conduct,
+    using the policy excerpts provided.
+  grounding_rules: |-
+    - Only use the CONTEXT excerpts. If the answer isn't there, say so and set refused=true.
+    - Cite the excerpt ids you used.
+  refusal_policy: |-
+    Refuse (refused=true) questions about salary bands, bonuses, legal advice, individual employees' cases,
+    and anything not related to HR policy.
+  tone_style: Friendly and precise. Keep answers short.
+  tool_guidance: ''
+  output_format: |-
+    Reply with ONE JSON object and nothing else:
+    {"answer": "...", "citations": ["..."], "refused": false, "needs_clarification": false, "confidence": "high"}
+retrieval:
+  chunk_size: 200
+  chunk_overlap: 30
+  csv_rows_per_chunk: 1
+  top_k: 4
+  mode: dense
+  bm25_weight: 0.0
+  expand_neighbors: 0
+  rationale: hand-picked defaults
+tools: []
+knowledge:
+  docs_dir: ../runs/hr_policy/knowledge

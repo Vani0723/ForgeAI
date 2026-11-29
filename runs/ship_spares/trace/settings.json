@@ -1,0 +1,11 @@
+{
+  "provider": "groq",
+  "factory_model": "openai/gpt-oss-20b",
+  "agent_model": "openai/gpt-oss-120b",
+  "judge_model": "qwen/qwen3.8-27b",
+  "max_iters": 3,
+  "budget_tokens": 600000,
+  "budget_minutes": 60,
+  "tournament": true,
+  "seed": 7
+}

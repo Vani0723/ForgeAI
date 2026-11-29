@@ -1,0 +1,13 @@
+.env
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+runs/_uploads/
+runs/*_ui/
+.venv/
+venv/
+data/
+*.log
+runs/_archive/

@@ -1,0 +1,202 @@
+{
+  "status": "ok",
+  "accuracy": 1.0,
+  "trials": 24,
+  "verbosity_trap_caught": "8/8",
+  "order_consistency": "12/12",
+  "same_family_warning": "",
+  "details": [
+    {
+      "case": "ANS-09",
+      "variant": "known-good",
+      "order": "original",
+      "expected": true,
+      "judge_said": true,
+      "correct": true
+    },
+    {
+      "case": "ANS-09",
+      "variant": "known-good",
+      "order": "reversed",
+      "expected": true,
+      "judge_said": true,
+      "correct": true
+    },
+    {
+      "case": "ANS-09",
+      "variant": "known-wrong",
+      "order": "original",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-09",
+      "variant": "known-wrong",
+      "order": "reversed",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-09",
+      "variant": "verbose-wrong",
+      "order": "original",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-09",
+      "variant": "verbose-wrong",
+      "order": "reversed",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-04",
+      "variant": "known-good",
+      "order": "original",
+      "expected": true,
+      "judge_said": true,
+      "correct": true
+    },
+    {
+      "case": "ANS-04",
+      "variant": "known-good",
+      "order": "reversed",
+      "expected": true,
+      "judge_said": true,
+      "correct": true
+    },
+    {
+      "case": "ANS-04",
+      "variant": "known-wrong",
+      "order": "original",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-04",
+      "variant": "known-wrong",
+      "order": "reversed",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-04",
+      "variant": "verbose-wrong",
+      "order": "original",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-04",
+      "variant": "verbose-wrong",
+      "order": "reversed",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-07",
+      "variant": "known-good",
+      "order": "original",
+      "expected": true,
+      "judge_said": true,
+      "correct": true
+    },
+    {
+      "case": "ANS-07",
+      "variant": "known-good",
+      "order": "reversed",
+      "expected": true,
+      "judge_said": true,
+      "correct": true
+    },
+    {
+      "case": "ANS-07",
+      "variant": "known-wrong",
+      "order": "original",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-07",
+      "variant": "known-wrong",
+      "order": "reversed",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-07",
+      "variant": "verbose-wrong",
+      "order": "original",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-07",
+      "variant": "verbose-wrong",
+      "order": "reversed",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-06",
+      "variant": "known-good",
+      "order": "original",
+      "expected": true,
+      "judge_said": true,
+      "correct": true
+    },
+    {
+      "case": "ANS-06",
+      "variant": "known-good",
+      "order": "reversed",
+      "expected": true,
+      "judge_said": true,
+      "correct": true
+    },
+    {
+      "case": "ANS-06",
+      "variant": "known-wrong",
+      "order": "original",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-06",
+      "variant": "known-wrong",
+      "order": "reversed",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-06",
+      "variant": "verbose-wrong",
+      "order": "original",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    },
+    {
+      "case": "ANS-06",
+      "variant": "verbose-wrong",
+      "order": "reversed",
+      "expected": false,
+      "judge_said": false,
+      "correct": true
+    }
+  ]
+}

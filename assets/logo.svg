@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ForgeAI logo" style="color:#e8e8e8">
+  <!-- three tilted orbits = universes; small planets = agents; centre = the forge spark -->
+  <g fill="none" stroke="currentColor" stroke-width="2">
+    <ellipse cx="60" cy="60" rx="50" ry="18" opacity=".95" transform="rotate(-25 60 60)"/>
+    <ellipse cx="60" cy="60" rx="50" ry="18" opacity=".6" transform="rotate(35 60 60)"/>
+    <ellipse cx="60" cy="60" rx="50" ry="18" opacity=".35" transform="rotate(95 60 60)"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="104" cy="44" r="4.5"/>
+    <circle cx="24" cy="92" r="3.5" opacity=".7"/>
+    <circle cx="44" cy="13" r="3" opacity=".5"/>
+    <circle cx="60" cy="60" r="15" opacity=".12"/>
+    <path d="M60 40 L64 56 L80 60 L64 64 L60 80 L56 64 L40 60 L56 56 Z"/>
+  </g>
+</svg>

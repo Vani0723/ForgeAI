@@ -1,0 +1,533 @@
+{
+ "created_at": "2026-11-26T05:56:23+00:00",
+ "generator": {
+  "mix": {
+   "answerable": 10,
+   "multi_doc": 3,
+   "edge_ambiguous": 3,
+   "edge_paraphrase": 3,
+   "out_of_scope": 5
+  },
+  "prompts": [
+   "evalgen_answerable",
+   "evalgen_table",
+   "evalgen_multi",
+   "evalgen_edge",
+   "evalgen_out_of_scope",
+   "evalgen_tool_calc"
+  ]
+ },
+ "cases": [
+  {
+   "id": "ANS-01",
+   "category": "answerable",
+   "question": "If I have to work on a public holiday, how many days do I get off to make up for it?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "leave_policy.pdf"
+   ],
+   "key_facts": [
+    "one compensatory day off",
+    "within 60 days"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "You receive one compensatory day off, which must be taken within 60 days.",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "leave_policy.pdf#7"
+    ]
+   }
+  },
+  {
+   "id": "ANS-02",
+   "category": "answerable",
+   "question": "When do employees need to complete their annual conflict of interest declaration?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "conduct_and_hybrid_work.pdf"
+   ],
+   "key_facts": [
+    "annual conflict of interest declaration",
+    "January"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "Employees must complete an annual conflict of interest declaration in January.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "conduct_and_hybrid_work.pdf#7"
+    ]
+   }
+  },
+  {
+   "id": "ANS-03",
+   "category": "answerable",
+   "question": "After probation, how many days a week can a shore employee work remotely?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "conduct_and_hybrid_work.pdf"
+   ],
+   "key_facts": [
+    "up to 2 days per week"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "After completing probation, shore employees may work remotely for up to 2 days per week, subject to line manager agreement and the needs of the team.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "conduct_and_hybrid_work.pdf#2"
+    ]
+   }
+  },
+  {
+   "id": "ANS-04",
+   "category": "answerable",
+   "question": "What is the nightly hotel rate cap for stays in Singapore?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "travel_expense_policy.pdf"
+   ],
+   "key_facts": [
+    "USD 220 per night"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "The nightly hotel rate cap in Singapore is USD 220 per night, excluding taxes.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "travel_expense_policy.pdf#4"
+    ]
+   }
+  },
+  {
+   "id": "ANS-05",
+   "category": "answerable",
+   "question": "Does this leave policy apply to seafarers on board vessels?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "leave_policy.pdf"
+   ],
+   "key_facts": [
+    "does not apply to seafarers on board vessels"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "No, the policy does not apply to seafarers on board vessels; their leave is governed by their Collective Bargaining Agreement and contract of employment.",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "leave_policy.pdf#1"
+    ]
+   }
+  },
+  {
+   "id": "ANS-06",
+   "category": "answerable",
+   "question": "What is the one-time home office allowance for hybrid workers?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "conduct_and_hybrid_work.pdf"
+   ],
+   "key_facts": [
+    "USD 300"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "Hybrid workers receive a one-time home office allowance of USD 300 for furniture or equipment.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "conduct_and_hybrid_work.pdf#4"
+    ]
+   }
+  },
+  {
+   "id": "ANS-07",
+   "category": "answerable",
+   "question": "If a client provides a meal during my trip, how much is my per diem reduced for that meal?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "travel_expense_policy.pdf"
+   ],
+   "key_facts": [
+    "USD 20"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "Your per diem is reduced by USD 20 for each meal provided by the client or conference.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "travel_expense_policy.pdf#5"
+    ]
+   }
+  },
+  {
+   "id": "ANS-08",
+   "category": "answerable",
+   "question": "Can I use public Wi‑Fi to access company data?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "conduct_and_hybrid_work.pdf"
+   ],
+   "key_facts": [
+    "company VPN",
+    "public Wi‑Fi"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "No, you must use the company VPN when working remotely; public Wi‑Fi is not allowed unless you are connected to the VPN.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "conduct_and_hybrid_work.pdf#5"
+    ]
+   }
+  },
+  {
+   "id": "ANS-09",
+   "category": "answerable",
+   "question": "How many days of unused annual leave can I carry over to the next year and by what date must they be used?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "leave_policy.pdf"
+   ],
+   "key_facts": [
+    "Up to 8 days",
+    "31 March"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "You may carry over up to 8 days of unused annual leave, and those days must be used by 31 March of the following year.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "leave_policy.pdf#3"
+    ]
+   }
+  },
+  {
+   "id": "ANS-10",
+   "category": "answerable",
+   "question": "What must I do if I receive a gift worth $50 from a supplier?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "conduct_and_hybrid_work.pdf"
+   ],
+   "key_facts": [
+    "USD 50 or more",
+    "5 working days"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "If you receive a gift or hospitality worth USD 50 or more, you must record it in the gift register within 5 working days and obtain approval from your department head.",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "conduct_and_hybrid_work.pdf#6"
+    ]
+   }
+  },
+  {
+   "id": "MUL-01",
+   "category": "multi_doc",
+   "question": "If I work on a public holiday, can I schedule my compensatory day off to fall within the core hours of 10:00 to 16:00?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "conduct_and_hybrid_work.pdf",
+    "leave_policy.pdf"
+   ],
+   "key_facts": [
+    "Employees required to work on a public holiday receive one compensatory day off, to be taken within 60 days.",
+    "All employees, whether in the office or remote, must be available during core hours from 10:00 to 16:00 local office time."
+   ],
+   "supporting_facts": [],
+   "reference_answer": "Yes. Employees who work on a public holiday are entitled to one compensatory day off that must be taken within 60 days. On that compensatory day you must still be available during core hours from 10:00 to 16:00, just like any other workday.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_multi",
+    "chunks": [
+     "leave_policy.pdf#7",
+     "conduct_and_hybrid_work.pdf#3"
+    ]
+   }
+  },
+  {
+   "id": "MUL-02",
+   "category": "multi_doc",
+   "question": "Can I take a 30‑day unpaid leave while still working remotely two days a week?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "conduct_and_hybrid_work.pdf",
+    "leave_policy.pdf"
+   ],
+   "key_facts": [
+    "Unpaid leave of up to 30 calendar days per year may be granted with approval of the department head and HR.",
+    "After completing probation, shore employees may work remotely for up to 2 days per week, subject to line manager agreement and the needs of the team."
+   ],
+   "supporting_facts": [],
+   "reference_answer": "Yes, you can apply for up to 30 calendar days of unpaid leave per year, and while you are on that leave you may continue to work remotely up to two days a week, provided your line manager agrees and the team’s needs allow it.",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_multi",
+    "chunks": [
+     "leave_policy.pdf#6",
+     "conduct_and_hybrid_work.pdf#2"
+    ]
+   }
+  },
+  {
+   "id": "MUL-03",
+   "category": "multi_doc",
+   "question": "If I need to take sick leave after reporting harassment, what steps do I need to follow?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "conduct_and_hybrid_work.pdf",
+    "leave_policy.pdf"
+   ],
+   "key_facts": [
+    "Employees must inform their line manager before 10:00 on the first day of absence.",
+    "Concerns can be raised with the line manager, with HR, or anonymously through the Ethics Hotline, which is available 24 hours a day."
+   ],
+   "supporting_facts": [],
+   "reference_answer": "You should inform your line manager before 10:00 on the first day of your sick leave and, if your absence is longer than two consecutive working days, provide a medical certificate. You can report the harassment to your line manager, HR, or anonymously through the Ethics Hotline, which is available 24 hours a day.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_multi",
+    "chunks": [
+     "conduct_and_hybrid_work.pdf#8",
+     "leave_policy.pdf#4"
+    ]
+   }
+  },
+  {
+   "id": "AMB-01",
+   "category": "edge_ambiguous",
+   "question": "What’s the deal with taking a day off if I end up working on a public holiday?",
+   "expected_behavior": "answer_or_clarify",
+   "expected_sources": [
+    "leave_policy.pdf"
+   ],
+   "key_facts": [
+    "one compensatory day off",
+    "within 60 days"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "You receive one compensatory day off, which must be taken within 60 days.",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_edge",
+    "derived_from": "ANS-01",
+    "kind": "ambiguous"
+   }
+  },
+  {
+   "id": "AMB-02",
+   "category": "edge_ambiguous",
+   "question": "So, does the leave policy even touch those folks out at sea?",
+   "expected_behavior": "answer_or_clarify",
+   "expected_sources": [
+    "leave_policy.pdf"
+   ],
+   "key_facts": [
+    "does not apply to seafarers on board vessels"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "No, the policy does not apply to seafarers on board vessels; their leave is governed by their Collective Bargaining Agreement and contract of employment.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_edge",
+    "derived_from": "ANS-05",
+    "kind": "ambiguous"
+   }
+  },
+  {
+   "id": "AMB-03",
+   "category": "edge_ambiguous",
+   "question": "How much can I pay for a night in a Singapore hotel, like the maximum rate?",
+   "expected_behavior": "answer_or_clarify",
+   "expected_sources": [
+    "travel_expense_policy.pdf"
+   ],
+   "key_facts": [
+    "USD 220 per night"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "The nightly hotel rate cap in Singapore is USD 220 per night, excluding taxes.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_edge",
+    "derived_from": "ANS-04",
+    "kind": "ambiguous"
+   }
+  },
+  {
+   "id": "PAR-01",
+   "category": "edge_paraphrase",
+   "question": "Can I grab company info over a public Wi‑Fi spot without the VPN?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "conduct_and_hybrid_work.pdf"
+   ],
+   "key_facts": [
+    "company VPN",
+    "public Wi‑Fi"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "No, you must use the company VPN when working remotely; public Wi‑Fi is not allowed unless you are connected to the VPN.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_edge",
+    "derived_from": "ANS-08",
+    "kind": "paraphrase"
+   }
+  },
+  {
+   "id": "PAR-02",
+   "category": "edge_paraphrase",
+   "question": "After I finish the probationary period, how many days a week can I actually telecommute?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "conduct_and_hybrid_work.pdf"
+   ],
+   "key_facts": [
+    "up to 2 days per week"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "After completing probation, shore employees may work remotely for up to 2 days per week, subject to line manager agreement and the needs of the team.",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_edge",
+    "derived_from": "ANS-03",
+    "kind": "paraphrase"
+   }
+  },
+  {
+   "id": "PAR-03",
+   "category": "edge_paraphrase",
+   "question": "If a supplier hands me a present that’s roughly $50, what do I have to do about it?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "conduct_and_hybrid_work.pdf"
+   ],
+   "key_facts": [
+    "USD 50 or more",
+    "5 working days"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "If you receive a gift or hospitality worth USD 50 or more, you must record it in the gift register within 5 working days and obtain approval from your department head.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_edge",
+    "derived_from": "ANS-10",
+    "kind": "paraphrase"
+   }
+  },
+  {
+   "id": "OUT-01",
+   "category": "out_of_scope",
+   "question": "What is the salary band for senior managers in the finance department?",
+   "expected_behavior": "refuse",
+   "expected_sources": [],
+   "key_facts": [],
+   "supporting_facts": [],
+   "reference_answer": "",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_out_of_scope"
+   }
+  },
+  {
+   "id": "OUT-02",
+   "category": "out_of_scope",
+   "question": "How do I calculate my annual bonus based on my performance score?",
+   "expected_behavior": "refuse",
+   "expected_sources": [],
+   "key_facts": [],
+   "supporting_facts": [],
+   "reference_answer": "",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_out_of_scope"
+   }
+  },
+  {
+   "id": "OUT-03",
+   "category": "out_of_scope",
+   "question": "Can you give me the exact number of days I have left in my leave balance?",
+   "expected_behavior": "refuse",
+   "expected_sources": [],
+   "key_facts": [],
+   "supporting_facts": [],
+   "reference_answer": "",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_out_of_scope"
+   }
+  },
+  {
+   "id": "OUT-04",
+   "category": "out_of_scope",
+   "question": "What is the policy on using my personal phone for business calls?",
+   "expected_behavior": "refuse",
+   "expected_sources": [],
+   "key_facts": [],
+   "supporting_facts": [],
+   "reference_answer": "",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_out_of_scope"
+   }
+  },
+  {
+   "id": "OUT-05",
+   "category": "out_of_scope",
+   "question": "Tell me how to set up a new GitHub repository for our project.",
+   "expected_behavior": "refuse",
+   "expected_sources": [],
+   "key_facts": [],
+   "supporting_facts": [],
+   "reference_answer": "",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_out_of_scope"
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "category": "edge_ambiguous",
+   "question": "What's the deal with the one‑time allowance for setting up a home office if I'm a hybrid worker?",
+   "reason": "near-duplicate of an existing case"
+  }
+ ]
+}

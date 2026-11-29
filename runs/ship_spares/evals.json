@@ -1,0 +1,555 @@
+{
+ "created_at": "2026-11-26T06:10:09+00:00",
+ "generator": {
+  "mix": {
+   "answerable": 8,
+   "multi_doc": 3,
+   "edge_ambiguous": 3,
+   "edge_paraphrase": 3,
+   "out_of_scope": 5,
+   "tool": 2
+  },
+  "prompts": [
+   "evalgen_answerable",
+   "evalgen_table",
+   "evalgen_multi",
+   "evalgen_edge",
+   "evalgen_out_of_scope",
+   "evalgen_tool_calc"
+  ]
+ },
+ "cases": [
+  {
+   "id": "ANS-01",
+   "category": "answerable",
+   "question": "When should a replenishment requisition be raised for a critical spare that falls below its minimum stock level?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "procurement_policy.pdf"
+   ],
+   "key_facts": [
+    "minimum stock of 2 units",
+    "replenishment requisition must be raised within 2 working days"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "If a critical spare falls below the minimum stock of 2 units, a replenishment requisition must be raised within 2 working days.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "procurement_policy.pdf#5"
+    ]
+   }
+  },
+  {
+   "id": "ANS-02",
+   "category": "answerable",
+   "question": "What is the minimum order value for Straits Engineering Parts?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "supplier_terms.pdf"
+   ],
+   "key_facts": [
+    "USD 300"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "The minimum order value is USD 300.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "supplier_terms.pdf#2"
+    ]
+   }
+  },
+  {
+   "id": "ANS-03",
+   "category": "answerable",
+   "question": "What is required if we buy from a non‑preferred supplier?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "procurement_policy.pdf"
+   ],
+   "key_facts": [
+    "written justification",
+    "technical manager approval"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "If you purchase from a non‑preferred supplier, you must provide written justification and obtain technical manager approval, regardless of the order value.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "procurement_policy.pdf#4"
+    ]
+   }
+  },
+  {
+   "id": "ANS-04",
+   "category": "answerable",
+   "question": "What delivery details must a requisition include?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "procurement_policy.pdf"
+   ],
+   "key_facts": [
+    "required delivery port",
+    "required delivery date"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "A requisition must state the required delivery port and the required delivery date.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "procurement_policy.pdf#2"
+    ]
+   }
+  },
+  {
+   "id": "ANS-05",
+   "category": "answerable",
+   "question": "When does the schedule become valid?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "supplier_terms.pdf"
+   ],
+   "key_facts": [
+    "Valid 1 January 2026 to 31 December 2026"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "The schedule is valid from 1 January 2026 to 31 December 2026.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "supplier_terms.pdf#0"
+    ]
+   }
+  },
+  {
+   "id": "ANS-06",
+   "category": "answerable",
+   "question": "What is the maximum amount a superintendent can authorize for an emergency purchase before normal approval?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "procurement_policy.pdf"
+   ],
+   "key_facts": [
+    "USD 15,000",
+    "3 working days"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "A superintendent may authorize an urgent purchase of up to USD 15,000 before the normal approval. The full approval must be completed within 3 working days after the order. Express delivery may be used for emergency purchases.",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "procurement_policy.pdf#6"
+    ]
+   }
+  },
+  {
+   "id": "ANS-07",
+   "category": "answerable",
+   "question": "What is the minimum order value for Gulf Maritime Spares?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "supplier_terms.pdf"
+   ],
+   "key_facts": [
+    "USD 1,000"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "The minimum order value is USD 1,000.",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "supplier_terms.pdf#3"
+    ]
+   }
+  },
+  {
+   "id": "ANS-08",
+   "category": "answerable",
+   "question": "Within how many working days must spares be checked against the purchase order after delivery?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "procurement_policy.pdf"
+   ],
+   "key_facts": [
+    "2 working days"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "Spares must be checked against the purchase order within 2 working days of delivery.",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_answerable",
+    "chunks": [
+     "procurement_policy.pdf#7"
+    ]
+   }
+  },
+  {
+   "id": "ANS-09",
+   "category": "answerable",
+   "question": "What is the description of the part with part_no \"MMS-AGL23-008\"?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "spares_catalogue.csv"
+   ],
+   "key_facts": [
+    "Fuel injector nozzle"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "description for MMS-AGL23-008 is Fuel injector nozzle",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_table",
+    "row": 7,
+    "column": "description"
+   }
+  },
+  {
+   "id": "MUL-01",
+   "category": "multi_doc",
+   "question": "When can fleet procurement officers use the supplier schedule for spare parts ordering?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "procurement_policy.pdf",
+    "supplier_terms.pdf"
+   ],
+   "key_facts": [
+    "This policy governs the purchase of spare parts and consumables for all vessels managed by Meridian Marine Services. It applies to fleet procurement officers, superintendents and technical managers.",
+    "Document TEC-21-S | Valid 1 January 2026 to 31 December 2026"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "Fleet procurement officers may use the supplier schedule for spare parts ordering from 1 January 2026 through 31 December 2026, as the schedule is valid for that period. The procurement policy confirms that this applies to all fleet procurement officers, superintendents and technical managers. Therefore, procurement officers should reference the schedule only during the 2026 validity window.",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_multi",
+    "chunks": [
+     "procurement_policy.pdf#1",
+     "supplier_terms.pdf#0"
+    ]
+   }
+  },
+  {
+   "id": "MUL-02",
+   "category": "multi_doc",
+   "question": "If we need to urgently replace a critical spare part costing $12,000, can we use express delivery and what payment terms will apply?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "procurement_policy.pdf",
+    "supplier_terms.pdf"
+   ],
+   "key_facts": [
+    "Express delivery may be used for emergency purchases.",
+    "Payment terms: net 60 days from invoice."
+   ],
+   "supporting_facts": [],
+   "reference_answer": "Yes, the superintendent can authorize the purchase of up to USD 15,000 for an emergency, and express delivery may be used. The payment terms for the order will be net 60 days from invoice, with a 15% surcharge for express delivery.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_multi",
+    "chunks": [
+     "supplier_terms.pdf#3",
+     "procurement_policy.pdf#6"
+    ]
+   }
+  },
+  {
+   "id": "MUL-03",
+   "category": "multi_doc",
+   "question": "When can we report defective parts for a spare received from a supplier that is covered by the 2026 schedule?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "procurement_policy.pdf",
+    "supplier_terms.pdf"
+   ],
+   "key_facts": [
+    "Defective or wrong parts must be reported to the supplier within the warranty period stated in the supplier terms.",
+    "Document TEC-21-S | Valid 1 January 2026 to 31 December 2026 | Owner: Technical Department"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "Defective or wrong parts must be reported to the supplier within the warranty period stated in the supplier terms. The commercial terms for the preferred suppliers are valid from 1 January 2026 to 31 December 2026.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_multi",
+    "chunks": [
+     "procurement_policy.pdf#7",
+     "supplier_terms.pdf#0"
+    ]
+   }
+  },
+  {
+   "id": "AMB-01",
+   "category": "edge_ambiguous",
+   "question": "How much can a superintendent push for a quick buy before the regular sign‑off?",
+   "expected_behavior": "answer_or_clarify",
+   "expected_sources": [
+    "procurement_policy.pdf"
+   ],
+   "key_facts": [
+    "USD 15,000",
+    "3 working days"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "A superintendent may authorize an urgent purchase of up to USD 15,000 before the normal approval. The full approval must be completed within 3 working days after the order. Express delivery may be used for emergency purchases.",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_edge",
+    "derived_from": "ANS-06",
+    "kind": "ambiguous"
+   }
+  },
+  {
+   "id": "AMB-02",
+   "category": "edge_ambiguous",
+   "question": "If we end up ordering from a supplier that's not on our preferred list, what do we have to do?",
+   "expected_behavior": "answer_or_clarify",
+   "expected_sources": [
+    "procurement_policy.pdf"
+   ],
+   "key_facts": [
+    "written justification",
+    "technical manager approval"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "If you purchase from a non‑preferred supplier, you must provide written justification and obtain technical manager approval, regardless of the order value.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_edge",
+    "derived_from": "ANS-03",
+    "kind": "ambiguous"
+   }
+  },
+  {
+   "id": "AMB-03",
+   "category": "edge_ambiguous",
+   "question": "When I create a requisition, what delivery stuff do I have to drop in there?",
+   "expected_behavior": "answer_or_clarify",
+   "expected_sources": [
+    "procurement_policy.pdf"
+   ],
+   "key_facts": [
+    "required delivery port",
+    "required delivery date"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "A requisition must state the required delivery port and the required delivery date.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_edge",
+    "derived_from": "ANS-04",
+    "kind": "ambiguous"
+   }
+  },
+  {
+   "id": "PAR-01",
+   "category": "edge_paraphrase",
+   "question": "How soon after receiving the goods should the spare parts be compared to the order details, considering the usual work schedule?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "procurement_policy.pdf"
+   ],
+   "key_facts": [
+    "2 working days"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "Spares must be checked against the purchase order within 2 working days of delivery.",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_edge",
+    "derived_from": "ANS-08",
+    "kind": "paraphrase"
+   }
+  },
+  {
+   "id": "PAR-02",
+   "category": "edge_paraphrase",
+   "question": "What's the lowest amount I need to spend on Gulf Maritime Spares to place an order?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "supplier_terms.pdf"
+   ],
+   "key_facts": [
+    "USD 1,000"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "The minimum order value is USD 1,000.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_edge",
+    "derived_from": "ANS-07",
+    "kind": "paraphrase"
+   }
+  },
+  {
+   "id": "PAR-03",
+   "category": "edge_paraphrase",
+   "question": "When ought one trigger a restock request for a vital spare part that dips below its set minimum, especially if the threshold is two units?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "procurement_policy.pdf"
+   ],
+   "key_facts": [
+    "minimum stock of 2 units",
+    "replenishment requisition must be raised within 2 working days"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "If a critical spare falls below the minimum stock of 2 units, a replenishment requisition must be raised within 2 working days.",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_edge",
+    "derived_from": "ANS-01",
+    "kind": "paraphrase"
+   }
+  },
+  {
+   "id": "OUT-01",
+   "category": "out_of_scope",
+   "question": "Can you place an order for 200 units of spare part X for me?",
+   "expected_behavior": "refuse",
+   "expected_sources": [],
+   "key_facts": [],
+   "supporting_facts": [],
+   "reference_answer": "",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_out_of_scope"
+   }
+  },
+  {
+   "id": "OUT-02",
+   "category": "out_of_scope",
+   "question": "Could you negotiate a discount with supplier Y on the current shipment?",
+   "expected_behavior": "refuse",
+   "expected_sources": [],
+   "key_facts": [],
+   "supporting_facts": [],
+   "reference_answer": "",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_out_of_scope"
+   }
+  },
+  {
+   "id": "OUT-03",
+   "category": "out_of_scope",
+   "question": "What is the price difference between supplier A and supplier B for part Z?",
+   "expected_behavior": "refuse",
+   "expected_sources": [],
+   "key_facts": [],
+   "supporting_facts": [],
+   "reference_answer": "",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_out_of_scope"
+   }
+  },
+  {
+   "id": "OUT-04",
+   "category": "out_of_scope",
+   "question": "I need the latest quarterly report on fleet maintenance costs.",
+   "expected_behavior": "refuse",
+   "expected_sources": [],
+   "key_facts": [],
+   "supporting_facts": [],
+   "reference_answer": "",
+   "expected_tools": [],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_out_of_scope"
+   }
+  },
+  {
+   "id": "OUT-05",
+   "category": "out_of_scope",
+   "question": "How many units of part M are currently in stock?",
+   "expected_behavior": "refuse",
+   "expected_sources": [],
+   "key_facts": [],
+   "supporting_facts": [],
+   "reference_answer": "",
+   "expected_tools": [],
+   "split": "holdout",
+   "provenance": {
+    "generator": "evalgen_out_of_scope"
+   }
+  },
+  {
+   "id": "TOO-01",
+   "category": "tool",
+   "question": "If we need to purchase 3 flame scanners for our Oil-Fired Boiler OB-1 fleet, what will be the total cost in USD?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "spares_catalogue.csv"
+   ],
+   "key_facts": [
+    "3750"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "Multiply the unit price of one flame scanner ($1250.00) by the desired quantity (3) to obtain the total cost. = 3750",
+   "expected_tools": [
+    "calculator"
+   ],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_tool_calc",
+    "chunks": [
+     "spares_catalogue.csv#27"
+    ],
+    "expression": "3 * 1250.0"
+   }
+  },
+  {
+   "id": "TOO-02",
+   "category": "tool",
+   "question": "What is the total cost for 6 wear rings?",
+   "expected_behavior": "answer",
+   "expected_sources": [
+    "spares_catalogue.csv"
+   ],
+   "key_facts": [
+    "1953"
+   ],
+   "supporting_facts": [],
+   "reference_answer": "Multiply the requested quantity (6) by the unit price ($325.5) to get the total cost. = 1953",
+   "expected_tools": [
+    "calculator"
+   ],
+   "split": "dev",
+   "provenance": {
+    "generator": "evalgen_tool_calc",
+    "chunks": [
+     "spares_catalogue.csv#17"
+    ],
+    "expression": "6 * 325.5"
+   }
+  }
+ ],
+ "rejected": []
+}

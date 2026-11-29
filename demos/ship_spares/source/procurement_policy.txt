@@ -1,0 +1,30 @@
+# Meridian Marine Services - Fleet Spares Procurement Policy
+Policy TEC-21 | Version 4.1 | Effective 1 February 2026 | Owner: Technical Department
+
+## 1. Scope
+This policy governs the purchase of spare parts and consumables for all vessels managed by Meridian Marine Services. It applies to fleet procurement officers, superintendents and technical managers.
+
+## 2. Requisitions
+Every purchase starts with a requisition raised by the vessel or the superintendent in the planned maintenance system. A requisition must state the vessel name, the equipment, the part number from the spares catalogue, the quantity, the required delivery port and the required delivery date.
+
+## 3. Approval Thresholds
+Approval levels are based on the total order value in USD, including any express delivery surcharge and after supplier discounts:
+Up to USD 5,000: approval by the vessel superintendent.
+Above USD 5,000 and up to USD 25,000: approval by the technical manager.
+Above USD 25,000: approval by the fleet director, and at least three competitive quotations must be attached to the requisition.
+Splitting a requirement into several smaller orders to stay below a threshold is prohibited.
+
+## 4. Preferred Suppliers
+Orders should be placed with a preferred supplier listed in the supplier terms schedule. Buying from a non-preferred supplier requires written justification and technical manager approval regardless of order value.
+
+## 5. Critical Spares
+Parts marked with criticality "high" in the spares catalogue are critical spares. Each warehouse must keep a minimum stock of 2 units of every critical spare. When stock of a critical spare falls below 2 units, a replenishment requisition must be raised within 2 working days.
+
+## 6. Emergency Purchases
+In an emergency (a vessel unable to sail or a safety-critical defect), the superintendent may authorise an urgent purchase of up to USD 15,000 before the normal approval. The full approval must be completed within 3 working days after the order. Express delivery may be used for emergency purchases.
+
+## 7. Receiving and Quality
+Spares received must be checked against the purchase order within 2 working days of delivery. Defective or wrong parts must be reported to the supplier within the warranty period stated in the supplier terms.
+
+## 8. Restrictions
+Procurement officers must not accept gifts from suppliers and must not disclose one supplier's prices to another supplier.

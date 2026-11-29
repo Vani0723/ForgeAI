@@ -1,0 +1,31 @@
+# Meridian Marine Services - Preferred Supplier Terms Schedule 2026
+Document TEC-21-S | Valid 1 January 2026 to 31 December 2026 | Owner: Technical Department
+
+This schedule summarises the commercial terms agreed with our three preferred spares suppliers. Supplier IDs match the supplier_id column of the spares catalogue.
+
+## SUP-01 Nordhavn Marine Supply (Rotterdam, Netherlands)
+Payment terms: net 45 days from invoice.
+Minimum order value: USD 500.
+Volume discount: 5% on orders with a value above USD 10,000 before discount.
+Express delivery: available to European ports with a surcharge of 12% of the order value; it reduces lead time by half.
+Warranty: 12 months from delivery.
+Standard delivery terms: DAP (Delivered at Place) to the nominated port.
+
+## SUP-02 Straits Engineering Parts (Singapore)
+Payment terms: net 30 days from invoice.
+Minimum order value: USD 300.
+Volume discount: 7% on orders with a value above USD 15,000 before discount.
+Express delivery: available to Asian ports with a surcharge of 10% of the order value; it reduces lead time by half.
+Warranty: 18 months from delivery.
+Standard delivery terms: DAP to the nominated port.
+
+## SUP-03 Gulf Maritime Spares (Fujairah, UAE)
+Payment terms: net 60 days from invoice.
+Minimum order value: USD 1,000.
+Volume discount: none.
+Express delivery: available to Middle East and Indian ports with a surcharge of 15% of the order value; it reduces lead time by half.
+Warranty: 6 months from delivery.
+Standard delivery terms: FCA (Free Carrier) Fujairah; the buyer arranges onward shipping.
+
+## Calculating an Order Total
+Order value = unit price x quantity, summed over all lines for the same supplier. The volume discount is applied first, on the order value. The express surcharge, if any, is then applied to the discounted value. Prices in the catalogue are in USD and exclude taxes and port charges.

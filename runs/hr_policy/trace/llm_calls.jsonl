@@ -1,0 +1,345 @@
+{"t": 1795672582.5546973, "role": "factory", "stage": "intake.profile", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 782, "completion_tokens": 138}
+{"t": 1795672582.5577044, "role": "factory", "stage": "intake.profile", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 915, "completion_tokens": 119}
+{"t": 1795672582.5597026, "role": "factory", "stage": "intake.profile", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 794, "completion_tokens": 131}
+{"t": 1795672582.561703, "role": "factory", "stage": "intake.questions", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 840, "completion_tokens": 433}
+{"t": 1795672582.5714324, "role": "factory", "stage": "intake.requirements", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 1230, "completion_tokens": 409}
+{"t": 1795672582.595433, "role": "factory", "stage": "guard", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 1075, "completion_tokens": 253}
+{"t": 1795672582.6184318, "role": "factory", "stage": "guard", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 897, "completion_tokens": 350}
+{"t": 1795672582.6394324, "role": "factory", "stage": "guard", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 856, "completion_tokens": 195}
+{"t": 1795672582.6634326, "role": "factory", "stage": "guard", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 859, "completion_tokens": 204}
+{"t": 1795672582.6854327, "role": "factory", "stage": "guard", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 808, "completion_tokens": 265}
+{"t": 1795672582.704439, "role": "factory", "stage": "guard", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 968, "completion_tokens": 67}
+{"t": 1795672582.717969, "role": "factory", "stage": "guard", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 956, "completion_tokens": 77}
+{"t": 1795672582.7259617, "role": "factory", "stage": "generator.tools", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 822, "completion_tokens": 175}
+{"t": 1795672582.7309616, "role": "factory", "stage": "generator.tools", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 494, "completion_tokens": 54}
+{"t": 1795672582.816892, "role": "factory", "stage": "evalgen.answerable", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 472, "completion_tokens": 90}
+{"t": 1795672582.8188915, "role": "factory", "stage": "evalgen.answerable", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 484, "completion_tokens": 68}
+{"t": 1795672582.8208919, "role": "factory", "stage": "evalgen.answerable", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 505, "completion_tokens": 96}
+{"t": 1795672582.8238912, "role": "factory", "stage": "evalgen.answerable", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 500, "completion_tokens": 70}
+{"t": 1795672582.8258915, "role": "factory", "stage": "evalgen.answerable", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 492, "completion_tokens": 168}
+{"t": 1795672582.8278947, "role": "factory", "stage": "evalgen.answerable", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 499, "completion_tokens": 111}
+{"t": 1795672582.8298914, "role": "factory", "stage": "evalgen.answerable", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 506, "completion_tokens": 79}
+{"t": 1795672582.8328912, "role": "factory", "stage": "evalgen.answerable", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 478, "completion_tokens": 143}
+{"t": 1795672582.8348925, "role": "factory", "stage": "evalgen.answerable", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 521, "completion_tokens": 113}
+{"t": 1795672582.8368917, "role": "factory", "stage": "evalgen.answerable", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 509, "completion_tokens": 99}
+{"t": 1795672583.2639291, "role": "factory", "stage": "evalgen.multi", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 478, "completion_tokens": 234}
+{"t": 1795672583.267449, "role": "factory", "stage": "evalgen.multi", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 522, "completion_tokens": 222}
+{"t": 1795672583.2699666, "role": "factory", "stage": "evalgen.multi", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 540, "completion_tokens": 187}
+{"t": 1795672583.2726989, "role": "factory", "stage": "evalgen.edge", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 329, "completion_tokens": 59}
+{"t": 1795672583.2747147, "role": "factory", "stage": "evalgen.edge", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 339, "completion_tokens": 52}
+{"t": 1795672583.276714, "role": "factory", "stage": "evalgen.edge", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 342, "completion_tokens": 56}
+{"t": 1795672583.278714, "role": "factory", "stage": "evalgen.edge", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 328, "completion_tokens": 54}
+{"t": 1795672583.280712, "role": "factory", "stage": "evalgen.edge", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 340, "completion_tokens": 54}
+{"t": 1795672583.2827177, "role": "factory", "stage": "evalgen.edge", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 346, "completion_tokens": 96}
+{"t": 1795672583.28471, "role": "factory", "stage": "evalgen.edge", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 352, "completion_tokens": 60}
+{"t": 1795672583.2867155, "role": "factory", "stage": "evalgen.oos", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 463, "completion_tokens": 129}
+{"t": 1795672583.3588634, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 392, "completion_tokens": 85}
+{"t": 1795672583.3608634, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 392, "completion_tokens": 85}
+{"t": 1795672583.3628685, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 381, "completion_tokens": 154}
+{"t": 1795672583.3638632, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 381, "completion_tokens": 154}
+{"t": 1795672583.3658636, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 459, "completion_tokens": 196}
+{"t": 1795672583.367863, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 459, "completion_tokens": 196}
+{"t": 1795672583.369871, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 353, "completion_tokens": 53}
+{"t": 1795672583.3718634, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 353, "completion_tokens": 53}
+{"t": 1795672583.3738635, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 355, "completion_tokens": 121}
+{"t": 1795672583.3758633, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 355, "completion_tokens": 121}
+{"t": 1795672583.376863, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 433, "completion_tokens": 166}
+{"t": 1795672583.3788629, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 433, "completion_tokens": 166}
+{"t": 1795672583.380863, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 364, "completion_tokens": 53}
+{"t": 1795672583.3828633, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 364, "completion_tokens": 53}
+{"t": 1795672583.3838627, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 364, "completion_tokens": 128}
+{"t": 1795672583.386863, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 364, "completion_tokens": 128}
+{"t": 1795672583.3888652, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 441, "completion_tokens": 128}
+{"t": 1795672583.390864, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 441, "completion_tokens": 128}
+{"t": 1795672583.3918633, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 355, "completion_tokens": 51}
+{"t": 1795672583.3938634, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 355, "completion_tokens": 51}
+{"t": 1795672583.395863, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 364, "completion_tokens": 130}
+{"t": 1795672583.396863, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 364, "completion_tokens": 130}
+{"t": 1795672583.397868, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 442, "completion_tokens": 122}
+{"t": 1795672583.3998673, "role": "judge", "stage": "judge.calibration", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 442, "completion_tokens": 122}
+{"t": 1795672583.4028718, "role": "factory", "stage": "generator.prompt", "model": "openai/gpt-oss-20b", "cached": true, "prompt_tokens": 644, "completion_tokens": 194}
+{"t": 1795672585.1572082, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1466, "completion_tokens": 78, "latency": 1.02}
+{"t": 1795672585.289165, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1534, "completion_tokens": 121, "latency": 1.15}
+{"t": 1795672585.8371036, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1400, "completion_tokens": 88, "latency": 0.67}
+{"t": 1795672586.2753253, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1496, "completion_tokens": 87, "latency": 0.97}
+{"t": 1795672586.2813258, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1243, "completion_tokens": 76, "latency": 0.43}
+{"t": 1795672586.3448303, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672586.9637785, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1340, "completion_tokens": 72, "latency": 0.67}
+{"t": 1795672587.026762, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 7.5}
+{"t": 1795672595.2582855, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1327, "completion_tokens": 94, "latency": 0.73}
+{"t": 1795672595.3208213, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795672596.8997488, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 6.5}
+{"t": 1795672603.8734226, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672605.499623, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1383, "completion_tokens": 79, "latency": 2.1}
+{"t": 1795672605.5627723, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 2.5}
+{"t": 1795672608.819449, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1334, "completion_tokens": 141, "latency": 0.75}
+{"t": 1795672609.1183727, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 631, "completion_tokens": 81, "latency": 0.29}
+{"t": 1795672609.1747375, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672615.4284036, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 5.5}
+{"t": 1795672620.9755247, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795672621.416978, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1483, "completion_tokens": 155, "latency": 0.74}
+{"t": 1795672622.0954194, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 857, "completion_tokens": 264, "latency": 0.68}
+{"t": 1795672622.1558185, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 5.5}
+{"t": 1795672628.5398095, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1528, "completion_tokens": 203, "latency": 0.88}
+{"t": 1795672629.2612538, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 873, "completion_tokens": 229, "latency": 0.72}
+{"t": 1795672629.321849, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672633.5277815, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 6.5}
+{"t": 1795672640.0828457, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795672640.8247721, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1481, "completion_tokens": 229, "latency": 1.0}
+{"t": 1795672640.881278, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795672652.6357708, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 1.5}
+{"t": 1795672653.93388, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1501, "completion_tokens": 107, "latency": 0.55}
+{"t": 1795672654.1878164, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672654.2746809, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 800, "completion_tokens": 92, "latency": 0.34}
+{"t": 1795672654.3326058, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672664.7477725, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 1.5}
+{"t": 1795672665.6740868, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1352, "completion_tokens": 106, "latency": 0.84}
+{"t": 1795672665.7325504, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795672666.3063052, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795672675.7439728, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1362, "completion_tokens": 97, "latency": 0.51}
+{"t": 1795672675.79911, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795672675.8486338, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672687.9263852, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1509, "completion_tokens": 82, "latency": 0.58}
+{"t": 1795672687.9899974, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672688.3500292, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672699.256735, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1331, "completion_tokens": 136, "latency": 0.77}
+{"t": 1795672699.6026483, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 629, "completion_tokens": 81, "latency": 0.34}
+{"t": 1795672699.69622, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672699.895627, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672710.4493325, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672710.971635, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1419, "completion_tokens": 79, "latency": 0.77}
+{"t": 1795672711.0332952, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672721.9999547, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672722.231973, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1431, "completion_tokens": 70, "latency": 0.7}
+{"t": 1795672722.2939324, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672733.8455565, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795672734.1138787, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1501, "completion_tokens": 83, "latency": 0.61}
+{"t": 1795672734.1774757, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795672738.515035, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1324, "completion_tokens": 141, "latency": 0.84}
+{"t": 1795672738.576408, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672747.4386232, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 2.5}
+{"t": 1795672749.7629166, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1281, "completion_tokens": 77, "latency": 0.68}
+{"t": 1795672749.9917614, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672762.0681684, "role": "agent", "stage": "agent.iter0", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1572, "completion_tokens": 60, "latency": 0.57}
+{"t": 1795672762.7851295, "role": "factory", "stage": "optimizer.patch", "model": "openai/gpt-oss-20b", "cached": false, "prompt_tokens": 656, "completion_tokens": 357, "latency": 0.71}
+{"t": 1795672763.7067258, "role": "factory", "stage": "optimizer.patch", "model": "openai/gpt-oss-20b", "cached": false, "prompt_tokens": 731, "completion_tokens": 337, "latency": 0.9}
+{"t": 1795672763.7951972, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795672763.8017452, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 4.5}
+{"t": 1795672768.0058877, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1569, "completion_tokens": 76, "latency": 0.71}
+{"t": 1795672768.0729856, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795672768.3501935, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672777.9393036, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1503, "completion_tokens": 89, "latency": 1.36}
+{"t": 1795672778.0014868, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672778.9020088, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795672788.551994, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795672788.962938, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1637, "completion_tokens": 64, "latency": 0.56}
+{"t": 1795672789.407141, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 817, "completion_tokens": 81, "latency": 0.44}
+{"t": 1795672789.4710429, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 7.5}
+{"t": 1795672797.7038522, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1346, "completion_tokens": 77, "latency": 0.73}
+{"t": 1795672797.7712958, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672802.108292, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 7.5}
+{"t": 1795672809.6639109, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672810.7074523, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1443, "completion_tokens": 73, "latency": 2.43}
+{"t": 1795672810.7760074, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 7.5}
+{"t": 1795672818.899681, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1486, "completion_tokens": 78, "latency": 0.62}
+{"t": 1795672818.9579606, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672821.2192507, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795672830.368021, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1430, "completion_tokens": 118, "latency": 0.91}
+{"t": 1795672830.4386663, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795672830.7706954, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672840.7120697, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1603, "completion_tokens": 89, "latency": 0.77}
+{"t": 1795672840.7760875, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795672841.3239005, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672850.0300827, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1437, "completion_tokens": 112, "latency": 0.75}
+{"t": 1795672850.5406897, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 630, "completion_tokens": 88, "latency": 0.51}
+{"t": 1795672850.610301, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 4.5}
+{"t": 1795672851.885248, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795672855.4550064, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795672855.8612206, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1586, "completion_tokens": 100, "latency": 0.75}
+{"t": 1795672856.6853945, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 845, "completion_tokens": 270, "latency": 0.82}
+{"t": 1795672856.75184, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795672867.0082958, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1584, "completion_tokens": 213, "latency": 1.75}
+{"t": 1795672867.0798745, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 6.5}
+{"t": 1795672869.007017, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 4.5}
+{"t": 1795672873.6303144, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795672874.505599, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1631, "completion_tokens": 260, "latency": 1.0}
+{"t": 1795672875.0131133, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 884, "completion_tokens": 97, "latency": 0.5}
+{"t": 1795672875.073611, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672887.1918247, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795672887.3389812, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1455, "completion_tokens": 110, "latency": 0.76}
+{"t": 1795672887.4066956, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795672900.4109972, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1612, "completion_tokens": 76, "latency": 0.5}
+{"t": 1795672900.480636, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795672900.7421167, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672911.2556577, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1465, "completion_tokens": 96, "latency": 1.27}
+{"t": 1795672911.2940972, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 5.5}
+{"t": 1795672911.3166022, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 5.5}
+{"t": 1795672916.8703191, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795672917.511769, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1604, "completion_tokens": 83, "latency": 0.72}
+{"t": 1795672917.5891855, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795672928.3667645, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1434, "completion_tokens": 137, "latency": 2.28}
+{"t": 1795672928.7755625, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 627, "completion_tokens": 78, "latency": 0.4}
+{"t": 1795672928.8458583, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795672930.4219687, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795672932.973967, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1522, "completion_tokens": 53, "latency": 0.63}
+{"t": 1795672933.0404723, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672933.9668257, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672945.159925, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1534, "completion_tokens": 46, "latency": 0.62}
+{"t": 1795672945.220079, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795672945.5202613, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795672955.4327946, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1604, "completion_tokens": 83, "latency": 0.41}
+{"t": 1795672955.4964063, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795672955.7749348, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 4.5}
+{"t": 1795672959.6348836, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1427, "completion_tokens": 83, "latency": 0.64}
+{"t": 1795672959.7048666, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 4.5}
+{"t": 1795672960.3218472, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 5.5}
+{"t": 1795672964.545192, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1384, "completion_tokens": 55, "latency": 0.34}
+{"t": 1795672965.8711085, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795672969.7352052, "role": "agent", "stage": "agent.iter1", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1675, "completion_tokens": 46, "latency": 0.36}
+{"t": 1795672970.2476401, "role": "factory", "stage": "optimizer.patch", "model": "openai/gpt-oss-20b", "cached": false, "prompt_tokens": 725, "completion_tokens": 293, "latency": 0.49}
+{"t": 1795672971.066746, "role": "factory", "stage": "optimizer.patch", "model": "openai/gpt-oss-20b", "cached": false, "prompt_tokens": 728, "completion_tokens": 452, "latency": 0.81}
+{"t": 1795672971.1571257, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 4.5}
+{"t": 1795672971.160127, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795672975.7070475, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795672977.981333, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1501, "completion_tokens": 64, "latency": 3.32}
+{"t": 1795672978.0541055, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 6.5}
+{"t": 1795672985.1975894, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1435, "completion_tokens": 74, "latency": 0.64}
+{"t": 1795672985.2555017, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795672988.2575667, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795672996.870069, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795672997.4849613, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1531, "completion_tokens": 75, "latency": 0.73}
+{"t": 1795672997.5473216, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 7.5}
+{"t": 1795673005.5758643, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1278, "completion_tokens": 65, "latency": 0.53}
+{"t": 1795673005.6389449, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673010.419226, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 6.5}
+{"t": 1795673015.8151567, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1375, "completion_tokens": 66, "latency": 0.67}
+{"t": 1795673015.8775272, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795673016.9699848, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795673027.0797553, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1418, "completion_tokens": 70, "latency": 0.7}
+{"t": 1795673027.1465545, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795673027.522841, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673036.3994424, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1362, "completion_tokens": 88, "latency": 0.75}
+{"t": 1795673036.4624872, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 5.5}
+{"t": 1795673037.073587, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 5.5}
+{"t": 1795673042.6417506, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795673043.0523543, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1535, "completion_tokens": 90, "latency": 1.09}
+{"t": 1795673043.1180086, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 4.5}
+{"t": 1795673048.4812326, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1518, "completion_tokens": 97, "latency": 0.86}
+{"t": 1795673048.517032, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 845, "completion_tokens": 270}
+{"t": 1795673048.579438, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 6.5}
+{"t": 1795673053.9080307, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1369, "completion_tokens": 86, "latency": 0.76}
+{"t": 1795673053.9333758, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 627, "completion_tokens": 81}
+{"t": 1795673054.0002084, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673055.124404, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795673063.6729648, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795673064.3527868, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1516, "completion_tokens": 186, "latency": 0.85}
+{"t": 1795673064.7626822, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 806, "completion_tokens": 75, "latency": 0.4}
+{"t": 1795673064.8270912, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795673076.37895, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795673077.255865, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1563, "completion_tokens": 242, "latency": 1.08}
+{"t": 1795673077.7321196, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 871, "completion_tokens": 147, "latency": 0.47}
+{"t": 1795673077.8022785, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673087.8862987, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1387, "completion_tokens": 94, "latency": 0.58}
+{"t": 1795673087.952473, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795673089.9333682, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673099.4981573, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795673099.9882066, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1536, "completion_tokens": 79, "latency": 0.55}
+{"t": 1795673100.0601063, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795673111.319652, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1397, "completion_tokens": 84, "latency": 0.76}
+{"t": 1795673111.3924997, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795673112.0519392, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795673122.9405239, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795673123.3363593, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1544, "completion_tokens": 88, "latency": 0.78}
+{"t": 1795673123.4071045, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795673134.7641668, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1366, "completion_tokens": 136, "latency": 0.86}
+{"t": 1795673134.8185797, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795673135.490161, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795673143.943386, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1454, "completion_tokens": 45, "latency": 0.62}
+{"t": 1795673144.008512, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795673144.036224, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673153.128765, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1466, "completion_tokens": 50, "latency": 0.62}
+{"t": 1795673153.1918354, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795673153.5874944, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795673165.5235908, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1536, "completion_tokens": 71, "latency": 0.43}
+{"t": 1795673165.586185, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 4.5}
+{"t": 1795673165.7464616, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 6.5}
+{"t": 1795673170.6448872, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1359, "completion_tokens": 76, "latency": 0.56}
+{"t": 1795673170.704516, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 7.5}
+{"t": 1795673172.2917218, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795673179.0409603, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1316, "completion_tokens": 60, "latency": 0.83}
+{"t": 1795673180.836797, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 4.5}
+{"t": 1795673186.0036612, "role": "agent", "stage": "agent.iter2", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1607, "completion_tokens": 50, "latency": 0.66}
+{"t": 1795673187.1305966, "role": "factory", "stage": "optimizer.patch", "model": "openai/gpt-oss-20b", "cached": false, "prompt_tokens": 945, "completion_tokens": 588, "latency": 1.11}
+{"t": 1795673188.1542842, "role": "factory", "stage": "optimizer.patch", "model": "openai/gpt-oss-20b", "cached": false, "prompt_tokens": 989, "completion_tokens": 464, "latency": 1.01}
+{"t": 1795673188.2459412, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795673188.2569413, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795673191.8003118, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795673192.1621008, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1639, "completion_tokens": 67, "latency": 0.41}
+{"t": 1795673192.1927168, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 817, "completion_tokens": 81}
+{"t": 1795673192.2634451, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673202.2841885, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1505, "completion_tokens": 97, "latency": 0.52}
+{"t": 1795673202.3456247, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795673205.3534577, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795673214.4703581, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1571, "completion_tokens": 79, "latency": 0.61}
+{"t": 1795673214.532251, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795673215.1178176, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673224.6660085, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795673225.6310349, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1348, "completion_tokens": 80, "latency": 2.6}
+{"t": 1795673225.6956573, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 6.5}
+{"t": 1795673232.698371, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1445, "completion_tokens": 81, "latency": 0.5}
+{"t": 1795673232.7717693, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673236.2186468, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 7.5}
+{"t": 1795673242.699521, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1488, "completion_tokens": 84, "latency": 0.43}
+{"t": 1795673242.7547183, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795673243.758459, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795673247.1354008, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1432, "completion_tokens": 91, "latency": 0.88}
+{"t": 1795673247.2008932, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673247.3096437, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673256.8531342, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795673257.786134, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1605, "completion_tokens": 92, "latency": 1.08}
+{"t": 1795673257.8544273, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795673266.8999698, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1439, "completion_tokens": 114, "latency": 0.54}
+{"t": 1795673266.9255772, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 630, "completion_tokens": 88}
+{"t": 1795673266.987506, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 4.5}
+{"t": 1795673270.4006567, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 1.5}
+{"t": 1795673271.9701362, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795673272.8379276, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1588, "completion_tokens": 162, "latency": 1.35}
+{"t": 1795673273.1896837, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 852, "completion_tokens": 94, "latency": 0.35}
+{"t": 1795673273.249575, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673283.8963447, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1586, "completion_tokens": 279, "latency": 1.14}
+{"t": 1795673283.9609587, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 11.5}
+{"t": 1795673285.5197144, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673295.5077965, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795673297.5175023, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1633, "completion_tokens": 206, "latency": 2.49}
+{"t": 1795673298.2334993, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": false, "prompt_tokens": 872, "completion_tokens": 223, "latency": 0.71}
+{"t": 1795673298.298067, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 7.5}
+{"t": 1795673307.0412636, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1457, "completion_tokens": 111, "latency": 1.24}
+{"t": 1795673307.107614, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 9.5}
+{"t": 1795673309.059518, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 7.5}
+{"t": 1795673316.6525857, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 14.5}
+{"t": 1795673317.9776168, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1606, "completion_tokens": 85, "latency": 1.41}
+{"t": 1795673318.038502, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795673329.2611167, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1467, "completion_tokens": 100, "latency": 0.72}
+{"t": 1795673329.3244078, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 4.5}
+{"t": 1795673331.201691, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 2.5}
+{"t": 1795673333.8764265, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 13.5}
+{"t": 1795673334.3827105, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1614, "completion_tokens": 85, "latency": 0.68}
+{"t": 1795673334.4488885, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 3.5}
+{"t": 1795673339.5004141, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1436, "completion_tokens": 140, "latency": 1.55}
+{"t": 1795673339.5231643, "role": "judge", "stage": "judge", "model": "qwen/qwen3.8-27b", "cached": true, "prompt_tokens": 627, "completion_tokens": 78}
+{"t": 1795673339.5812976, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795673348.091024, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1606, "completion_tokens": 86, "latency": 0.71}
+{"t": 1795673348.1282108, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795673348.159211, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795673360.706702, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795673361.2143908, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1524, "completion_tokens": 57, "latency": 0.58}
+{"t": 1795673361.2734833, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 4.5}
+{"t": 1795673366.5345833, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1677, "completion_tokens": 49, "latency": 0.76}
+{"t": 1795673366.5907428, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 8.5}
+{"t": 1795673373.2575483, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 2.5}
+{"t": 1795673375.8116329, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 12.5}
+{"t": 1795673375.8459287, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1429, "completion_tokens": 97, "latency": 0.75}
+{"t": 1795673375.9131463, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 10.5}
+{"t": 1795673387.218627, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1386, "completion_tokens": 55, "latency": 0.8}
+{"t": 1795673388.3660278, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "event": "retry", "status": 429, "wait": 7.5}
+{"t": 1795673396.2281442, "role": "agent", "stage": "agent.iter3", "model": "openai/gpt-oss-120b", "cached": false, "prompt_tokens": 1536, "completion_tokens": 49, "latency": 0.36}

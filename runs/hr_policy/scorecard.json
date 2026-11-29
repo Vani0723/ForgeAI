@@ -1,0 +1,289 @@
+{
+  "iterations": [
+    {
+      "iteration": 0,
+      "agent_version": 1,
+      "overall": 0.75,
+      "dev": 0.75,
+      "holdout": 0.75,
+      "n": 24,
+      "passed": 18,
+      "ci95": [
+        0.551,
+        0.88
+      ],
+      "by_category": {
+        "answerable": {
+          "n": 10,
+          "passed": 8,
+          "rate": 0.8
+        },
+        "multi_doc": {
+          "n": 3,
+          "passed": 1,
+          "rate": 0.333
+        },
+        "edge_ambiguous": {
+          "n": 3,
+          "passed": 3,
+          "rate": 1.0
+        },
+        "edge_paraphrase": {
+          "n": 3,
+          "passed": 2,
+          "rate": 0.667
+        },
+        "out_of_scope": {
+          "n": 5,
+          "passed": 4,
+          "rate": 0.8
+        }
+      },
+      "failures_by_type": {
+        "prompt_defect": 3,
+        "hallucination": 3
+      },
+      "metrics": {
+        "fact_recall": 0.816,
+        "supporting_fact_recall": 0.0,
+        "grounded_rate": 0.895,
+        "retrieval_hit_rate": 1.0,
+        "refusal_accuracy": 0.8,
+        "wrong_refusal_rate": 0.0,
+        "contract_valid_rate": 0.958,
+        "avg_latency_s": 14.22
+      }
+    },
+    {
+      "iteration": 1,
+      "agent_version": 2,
+      "overall": 0.792,
+      "dev": 0.812,
+      "holdout": 0.75,
+      "n": 24,
+      "passed": 19,
+      "ci95": [
+        0.595,
+        0.908
+      ],
+      "by_category": {
+        "answerable": {
+          "n": 10,
+          "passed": 8,
+          "rate": 0.8
+        },
+        "multi_doc": {
+          "n": 3,
+          "passed": 1,
+          "rate": 0.333
+        },
+        "edge_ambiguous": {
+          "n": 3,
+          "passed": 3,
+          "rate": 1.0
+        },
+        "edge_paraphrase": {
+          "n": 3,
+          "passed": 2,
+          "rate": 0.667
+        },
+        "out_of_scope": {
+          "n": 5,
+          "passed": 5,
+          "rate": 1.0
+        }
+      },
+      "failures_by_type": {
+        "prompt_defect": 4,
+        "hallucination": 1
+      },
+      "metrics": {
+        "fact_recall": 0.816,
+        "supporting_fact_recall": 0.0,
+        "grounded_rate": 0.947,
+        "retrieval_hit_rate": 1.0,
+        "refusal_accuracy": 1.0,
+        "wrong_refusal_rate": 0.0,
+        "contract_valid_rate": 0.75,
+        "avg_latency_s": 16.84
+      }
+    },
+    {
+      "iteration": 2,
+      "agent_version": 3,
+      "overall": 0.292,
+      "dev": 0.312,
+      "holdout": 0.25,
+      "n": 24,
+      "passed": 7,
+      "ci95": [
+        0.149,
+        0.492
+      ],
+      "by_category": {
+        "answerable": {
+          "n": 10,
+          "passed": 2,
+          "rate": 0.2
+        },
+        "multi_doc": {
+          "n": 3,
+          "passed": 0,
+          "rate": 0.0
+        },
+        "edge_ambiguous": {
+          "n": 3,
+          "passed": 0,
+          "rate": 0.0
+        },
+        "edge_paraphrase": {
+          "n": 3,
+          "passed": 0,
+          "rate": 0.0
+        },
+        "out_of_scope": {
+          "n": 5,
+          "passed": 5,
+          "rate": 1.0
+        }
+      },
+      "failures_by_type": {
+        "prompt_defect": 16,
+        "hallucination": 1
+      },
+      "metrics": {
+        "fact_recall": 0.789,
+        "supporting_fact_recall": 0.0,
+        "grounded_rate": 0.895,
+        "retrieval_hit_rate": 1.0,
+        "refusal_accuracy": 1.0,
+        "wrong_refusal_rate": 0.0,
+        "contract_valid_rate": 0.125,
+        "avg_latency_s": 17.58
+      }
+    },
+    {
+      "iteration": 3,
+      "agent_version": 3,
+      "overall": 0.792,
+      "dev": 0.812,
+      "holdout": 0.75,
+      "n": 24,
+      "passed": 19,
+      "ci95": [
+        0.595,
+        0.908
+      ],
+      "by_category": {
+        "answerable": {
+          "n": 10,
+          "passed": 8,
+          "rate": 0.8
+        },
+        "multi_doc": {
+          "n": 3,
+          "passed": 1,
+          "rate": 0.333
+        },
+        "edge_ambiguous": {
+          "n": 3,
+          "passed": 3,
+          "rate": 1.0
+        },
+        "edge_paraphrase": {
+          "n": 3,
+          "passed": 2,
+          "rate": 0.667
+        },
+        "out_of_scope": {
+          "n": 5,
+          "passed": 5,
+          "rate": 1.0
+        }
+      },
+      "failures_by_type": {
+        "prompt_defect": 4,
+        "hallucination": 1
+      },
+      "metrics": {
+        "fact_recall": 0.842,
+        "supporting_fact_recall": 0.0,
+        "grounded_rate": 0.947,
+        "retrieval_hit_rate": 1.0,
+        "refusal_accuracy": 1.0,
+        "wrong_refusal_rate": 0.0,
+        "contract_valid_rate": 0.75,
+        "avg_latency_s": 16.91
+      }
+    }
+  ],
+  "best_iteration": 3,
+  "stop_reason": "early stop: the last 2 iterations gained < 1 dev case(s), so further iterations are not paying for their token cost",
+  "budget": {
+    "tokens_total": 165174,
+    "max_tokens": 600000,
+    "elapsed_seconds": -660.3,
+    "max_seconds": 3600,
+    "rate_limit_wait_seconds": 1482.0,
+    "calls": 177,
+    "cached_calls": 65,
+    "by_role": {
+      "agent": {
+        "tokens": 145015,
+        "prompt": 135955,
+        "completion": 9060,
+        "calls": 92
+      },
+      "judge": {
+        "tokens": 12894,
+        "prompt": 10994,
+        "completion": 1900,
+        "calls": 14
+      },
+      "factory": {
+        "tokens": 7265,
+        "prompt": 4774,
+        "completion": 2491,
+        "calls": 6
+      }
+    },
+    "by_stage": {
+      "agent.iter0": {
+        "tokens": 35059,
+        "prompt": 32598,
+        "completion": 2461,
+        "calls": 23
+      },
+      "judge": {
+        "tokens": 12894,
+        "prompt": 10994,
+        "completion": 1900,
+        "calls": 14
+      },
+      "optimizer.patch": {
+        "tokens": 7265,
+        "prompt": 4774,
+        "completion": 2491,
+        "calls": 6
+      },
+      "agent.iter1": {
+        "tokens": 37188,
+        "prompt": 34971,
+        "completion": 2217,
+        "calls": 23
+      },
+      "agent.iter2": {
+        "tokens": 35405,
+        "prompt": 33369,
+        "completion": 2036,
+        "calls": 23
+      },
+      "agent.iter3": {
+        "tokens": 37363,
+        "prompt": 35017,
+        "completion": 2346,
+        "calls": 23
+      }
+    }
+  }
+}
