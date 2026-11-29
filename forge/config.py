@@ -97,7 +97,7 @@ class Settings:
         self.judge_model = self.judge_model or _env("FORGE_JUDGE_MODEL", d["judge"])
         self.base_url = self.base_url or _env("FORGE_BASE_URL", spec["base_url"])
         if not self.api_key and spec["key_env"]:
-            self.api_key = _env(spec["key_env"])
+            self.api_key = _env(spec["key_env"]).strip().strip('"').strip("'")
 
     def model_for(self, role: str) -> str:
         return {"factory": self.factory_model, "agent": self.agent_model, "judge": self.judge_model}[role]

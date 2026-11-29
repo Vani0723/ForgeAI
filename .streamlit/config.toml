@@ -19,4 +19,4 @@ gatherUsageStats = false
 
 [client]
 toolbarMode = "viewer"
-showErrorDetails = false
+showErrorDetails = "none"

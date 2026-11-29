@@ -47,7 +47,7 @@ from forge.guard import run_guard  # noqa: E402
 from forge.index import HybridIndex  # noqa: E402
 from forge.ingest import chunk_all, load_folder  # noqa: E402
 from forge.intake import draft_requirements, generate_questions, profile_documents  # noqa: E402
-from forge.llm import LLM, Budget  # noqa: E402
+from forge.llm import LLM, Budget, LLMError  # noqa: E402
 from forge.report import requirements_markdown  # noqa: E402
 from forge.runtime import LANGUAGES, AgentRuntime, load_definition  # noqa: E402
 from forge.schemas import Requirements  # noqa: E402
@@ -1008,6 +1008,19 @@ def guided_tour(ws: Workspace) -> None:
             st.rerun()
 
 
+def safely(fn, *args) -> None:
+    """Run one tab. A failing AI call shows a clear message instead of a traceback."""
+    try:
+        fn(*args)
+    except LLMError as e:
+        if "No API key" in str(e):
+            st.error("The server's AI key is not configured, so building is unavailable right now. "
+                     "The example assistants' results are still viewable in **Results**.",
+                     icon=":material/key_off:")
+        else:
+            st.error(f"The AI service could not answer: {e}", icon=":material/cloud_off:")
+
+
 def main() -> None:
     inject_theme(current_theme())
     user = require_login()
@@ -1025,9 +1038,9 @@ def main() -> None:
              ":material/history: History"] + ([":material/shield_person: Admin"] if user["role"] == "admin" else [])
     tabs = st.tabs(names)
     with tabs[0]:
-        forge_tab(user, ws, settings)
+        safely(forge_tab, user, ws, settings)
     with tabs[1]:
-        portal_tab(ws, settings)
+        safely(portal_tab, ws, settings)
     with tabs[2]:
         results_tab(ws)
     with tabs[3]:
